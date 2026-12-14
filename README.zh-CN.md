@@ -1,6 +1,6 @@
 # IAP——智能接入协议（草案）
 
-[English](README.md)
+[English](README.md) · 项目页面：<https://capalens.com/zh/iap/>
 
 > **状态：草案 `0.1-draft`。** IAP 是 CapaLens 项目提出的早期提案，**不是**任何标准组织采纳的标准，
 > 也**不是** MCP 的组成部分，内容都可能修改。不存在“IAP 认证”或“符合 IAP 标准”这样的东西，

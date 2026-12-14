@@ -35,7 +35,8 @@ dev = ["pytest>=8", "ruff>=0.6", "mypy>=1.10", "cryptography>=42", "build>=1.2"]
 iap = "iap.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/DefineFuture/iap"
+Homepage = "https://capalens.com/en/iap/"
+Repository = "https://github.com/DefineFuture/iap"
 Specification = "https://github.com/DefineFuture/iap/tree/main/specs"
 Issues = "https://github.com/DefineFuture/iap/issues"
 

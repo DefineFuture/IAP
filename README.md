@@ -1,6 +1,6 @@
 # IAP — Intelligent Access Protocol (Draft)
 
-[简体中文](README.zh-CN.md)
+[简体中文](README.zh-CN.md) · Project page: <https://capalens.com/en/iap/>
 
 > **Status: Draft `0.1-draft`.** IAP is an early proposal by the CapaLens project. It is **not** a standard
 > adopted by any standards body, and it is **not** part of MCP. Everything here may change. Nobody should
