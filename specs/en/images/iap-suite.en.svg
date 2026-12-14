@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 668" width="1200" height="668" role="img" aria-label="The IAP documents">
+<title>The IAP documents</title>
+<defs><marker id="arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1D4ED8"/></marker><marker id="arr-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0F766E"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#15803D"/></marker><marker id="arr-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C2410C"/></marker><marker id="arr-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B45309"/></marker><marker id="arr-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6B7280"/></marker></defs>
+<rect width="1200" height="668" fill="#FFFFFF"/>
+<text x="40" y="40" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="22" fill="#1F2937" text-anchor="start" font-weight="bold">The IAP documents</text>
+<text x="40" y="66" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#4B5563" text-anchor="start" font-weight="normal">Ten documents with one version number. Each can be implemented on its own</text>
+<rect x="40" y="96" width="1120" height="96" rx="12" fill="#FFFFFF" stroke="#0F766E" stroke-width="3"/>
+<path d="M41.5,136 V109 a11.5,11.5 0 0 1 11.5,-11.5 H1147 a11.5,11.5 0 0 1 11.5,11.5 V136 z" fill="#CCFBF1"/>
+<text x="600.0" y="122.12" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="17.0" fill="#0F766E" text-anchor="middle" font-weight="bold">IAP   Overview</text>
+<text x="600.0" y="166.0" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="14.0" fill="#1F2937" text-anchor="middle" font-weight="normal">Twelve principles · roles · objects · operations · flows · relation to existing protocols</text>
+<rect x="40.0" y="212" width="265.0" height="156" rx="12" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="2"/>
+<path d="M41.5,250 V225 a11.5,11.5 0 0 1 11.5,-11.5 H292.0 a11.5,11.5 0 0 1 11.5,11.5 V250 z" fill="#DBEAFE"/>
+<text x="172.5" y="236.58" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5" fill="#1D4ED8" text-anchor="middle" font-weight="bold">IA-1   Terms</text>
+<text x="172.5" y="279.5" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">What counts as an Intelligent</text>
+<text x="172.5" y="299.75" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">Access</text>
+<text x="172.5" y="325.0" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">Forms, actions, how to refer</text>
+<text x="172.5" y="345.25" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">to one</text>
+<rect x="325.0" y="212" width="265.0" height="156" rx="12" fill="#FFFFFF" stroke="#15803D" stroke-width="2"/>
+<path d="M326.5,250 V225 a11.5,11.5 0 0 1 11.5,-11.5 H577.0 a11.5,11.5 0 0 1 11.5,11.5 V250 z" fill="#DCFCE7"/>
+<text x="457.5" y="236.58" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5" fill="#15803D" text-anchor="middle" font-weight="bold">IAP-1   Evidence record</text>
+<text x="457.5" y="279.5" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">The complete record of one</text>
+<text x="457.5" y="299.75" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">check</text>
+<text x="457.5" y="325.0" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">Who, what was checked, what</text>
+<text x="457.5" y="345.25" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">was not</text>
+<rect x="610.0" y="212" width="265.0" height="156" rx="12" fill="#FFFFFF" stroke="#15803D" stroke-width="2"/>
+<path d="M611.5,250 V225 a11.5,11.5 0 0 1 11.5,-11.5 H862.0 a11.5,11.5 0 0 1 11.5,11.5 V250 z" fill="#DCFCE7"/>
+<text x="742.5" y="236.58" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5" fill="#15803D" text-anchor="middle" font-weight="bold">IAP-6   Check catalogues</text>
+<text x="742.5" y="279.5" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">A rule set published as data</text>
+<text x="742.5" y="304.75" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">What each check looks at</text>
+<rect x="895.0" y="212" width="265.0" height="156" rx="12" fill="#FFFFFF" stroke="#15803D" stroke-width="2"/>
+<path d="M896.5,250 V225 a11.5,11.5 0 0 1 11.5,-11.5 H1147.0 a11.5,11.5 0 0 1 11.5,11.5 V250 z" fill="#DCFCE7"/>
+<text x="1027.5" y="236.58" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5" fill="#15803D" text-anchor="middle" font-weight="bold">IAP-7   Responses</text>
+<text x="1027.5" y="279.5" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">How the checked party responds</text>
+<text x="1027.5" y="304.75" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">Corrections; unfixed</text>
+<text x="1027.5" y="325.0" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">weaknesses</text>
+<rect x="40.0" y="388" width="360.0" height="128" rx="12" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+<path d="M41.5,426 V401 a11.5,11.5 0 0 1 11.5,-11.5 H387.0 a11.5,11.5 0 0 1 11.5,11.5 V426 z" fill="#FEF3C7"/>
+<text x="220.0" y="412.58" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5" fill="#B45309" text-anchor="middle" font-weight="bold">IAP-2   Signing</text>
+<text x="220.0" y="455.5" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">in-toto statement, DSSE envelope</text>
+<text x="220.0" y="480.75" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">Shows origin and integrity, not truth</text>
+<rect x="420.0" y="388" width="360.0" height="128" rx="12" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+<path d="M421.5,426 V401 a11.5,11.5 0 0 1 11.5,-11.5 H767.0 a11.5,11.5 0 0 1 11.5,11.5 V426 z" fill="#FEF3C7"/>
+<text x="600.0" y="412.58" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5" fill="#B45309" text-anchor="middle" font-weight="bold">IAP-3   Discovery and transport</text>
+<text x="600.0" y="455.5" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">Static files and an index</text>
+<text x="600.0" y="480.75" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">No service to run</text>
+<rect x="800.0" y="388" width="360.0" height="128" rx="12" fill="#FFFFFF" stroke="#C2410C" stroke-width="2"/>
+<path d="M801.5,426 V401 a11.5,11.5 0 0 1 11.5,-11.5 H1147.0 a11.5,11.5 0 0 1 11.5,11.5 V426 z" fill="#FFEDD5"/>
+<text x="980.0" y="412.58" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5" fill="#C2410C" text-anchor="middle" font-weight="bold">IAP-5   Consumer processing</text>
+<text x="980.0" y="455.5" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">Can the evidence be used now</text>
+<text x="980.0" y="480.75" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">Evaluation; showing it to people and models</text>
+<rect x="40.0" y="536" width="550.0" height="100" rx="12" fill="#FFFFFF" stroke="#6B7280" stroke-width="2"/>
+<path d="M41.5,574 V549 a11.5,11.5 0 0 1 11.5,-11.5 H577.0 a11.5,11.5 0 0 1 11.5,11.5 V574 z" fill="#F3F4F6"/>
+<text x="315.0" y="560.58" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5" fill="#6B7280" text-anchor="middle" font-weight="bold">IAP-4   Conformance and testing</text>
+<text x="315.0" y="603.5" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">Seven roles, 105 vector entries; no certification</text>
+<rect x="610.0" y="536" width="550.0" height="100" rx="12" fill="#FFFFFF" stroke="#6B7280" stroke-width="2"/>
+<path d="M611.5,574 V549 a11.5,11.5 0 0 1 11.5,-11.5 H1147.0 a11.5,11.5 0 0 1 11.5,11.5 V574 z" fill="#F3F4F6"/>
+<text x="885.0" y="560.58" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5" fill="#6B7280" text-anchor="middle" font-weight="bold">IAP-0   Governance and process</text>
+<text x="885.0" y="603.5" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">Maturity stages, versions, change process, names, licences</text>
+</svg>

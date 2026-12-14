@@ -1,0 +1,214 @@
+{
+  "iapCatalogue": "0.1-draft",
+  "ruleSet": {
+    "id": "example-rules",
+    "version": "2026.11"
+  },
+  "publisher": {
+    "name": "Example Checker Team",
+    "url": "https://checker.example.org"
+  },
+  "updatedAt": "2026-11-01T00:00:00Z",
+  "language": "en",
+  "checks": [
+    {
+      "id": "TRANSPORT-HTTPS",
+      "title": "The endpoint uses HTTPS",
+      "statement": "Requests to the endpoint travel over TLS.",
+      "appliesTo": [
+        "mcp",
+        "a2a",
+        "web_api"
+      ],
+      "method": "deterministic",
+      "outcomes": [
+        "pass",
+        "fail",
+        "unknown",
+        "skip"
+      ],
+      "since": "2026.09"
+    },
+    {
+      "id": "TOOL-NAMES-UNIQUE",
+      "title": "Tool names are unique",
+      "statement": "No two tools in the list share a name.",
+      "appliesTo": [
+        "mcp"
+      ],
+      "method": "deterministic",
+      "outcomes": [
+        "pass",
+        "fail",
+        "unknown",
+        "skip"
+      ],
+      "since": "2026.09",
+      "specRef": {
+        "title": "Model Context Protocol specification 2026-07-28",
+        "section": "server/tools",
+        "requirement": "must"
+      }
+    },
+    {
+      "id": "TOOL-SCHEMA-VALID",
+      "title": "Tool input schemas are valid",
+      "statement": "The input schema of the tool is a JSON Schema object.",
+      "appliesTo": [
+        "mcp"
+      ],
+      "method": "deterministic",
+      "outcomes": [
+        "pass",
+        "fail",
+        "unknown",
+        "skip"
+      ],
+      "since": "2026.09",
+      "specRef": {
+        "title": "Model Context Protocol specification 2026-07-28",
+        "section": "server/tools",
+        "requirement": "must"
+      }
+    },
+    {
+      "id": "AUTH-OAUTH-METADATA",
+      "title": "OAuth metadata is published",
+      "statement": "The authorization server metadata document can be fetched and parsed.",
+      "appliesTo": [
+        "mcp"
+      ],
+      "method": "deterministic",
+      "outcomes": [
+        "pass",
+        "fail",
+        "unknown",
+        "skip"
+      ],
+      "since": "2026.09"
+    },
+    {
+      "id": "AUTH-TOKEN-HANDLING",
+      "title": "Tokens are not echoed",
+      "statement": "A token sent to the server does not come back in a response.",
+      "appliesTo": [
+        "mcp"
+      ],
+      "method": "deterministic",
+      "outcomes": [
+        "pass",
+        "fail",
+        "unknown",
+        "skip"
+      ],
+      "since": "2026.09",
+      "invokes": false
+    },
+    {
+      "id": "PROMPTS-LIST",
+      "title": "The prompt list can be read",
+      "statement": "A server that declares prompts returns a prompt list.",
+      "appliesTo": [
+        "mcp"
+      ],
+      "method": "deterministic",
+      "outcomes": [
+        "pass",
+        "fail",
+        "unknown",
+        "skip"
+      ],
+      "since": "2026.09"
+    },
+    {
+      "id": "DESC-SUSPICIOUS-INSTRUCTION",
+      "title": "No instruction-like wording in descriptions",
+      "statement": "The description holds no wording from the public word list of instruction overrides.",
+      "appliesTo": [
+        "mcp"
+      ],
+      "method": "heuristic",
+      "outcomes": [
+        "pass",
+        "review",
+        "unknown",
+        "skip"
+      ],
+      "since": "2026.09"
+    },
+    {
+      "id": "DEFS-UNCHANGED-SINCE-BASELINE",
+      "title": "Definitions unchanged since an earlier record",
+      "statement": "Every definition has the digest an earlier record gives.",
+      "appliesTo": [
+        "mcp"
+      ],
+      "method": "heuristic",
+      "outcomes": [
+        "pass",
+        "review",
+        "unknown",
+        "skip"
+      ],
+      "since": "2026.09"
+    },
+    {
+      "id": "DESC-CONTRADICTS-ANNOTATIONS",
+      "title": "Description and annotations agree",
+      "statement": "A language model reading the description finds nothing that contradicts the declared annotations.",
+      "appliesTo": [
+        "mcp"
+      ],
+      "method": "model",
+      "outcomes": [
+        "pass",
+        "review",
+        "unknown",
+        "skip"
+      ],
+      "since": "2026.11"
+    },
+    {
+      "id": "DOC-MATCHES-TOOLS",
+      "title": "Public documentation matches the server",
+      "statement": "A person compared the public documentation with the tool list and found them the same.",
+      "appliesTo": [
+        "mcp"
+      ],
+      "method": "manual",
+      "outcomes": [
+        "pass",
+        "fail",
+        "unknown"
+      ],
+      "since": "2026.09"
+    },
+    {
+      "id": "SKILL-FRONTMATTER",
+      "title": "SKILL.md has readable front matter",
+      "statement": "SKILL.md starts with front matter that names and describes the skill.",
+      "appliesTo": [
+        "skill"
+      ],
+      "method": "deterministic",
+      "outcomes": [
+        "pass",
+        "fail",
+        "unknown",
+        "skip"
+      ],
+      "since": "2026.09",
+      "specRef": {
+        "title": "Agent Skills format"
+      }
+    }
+  ],
+  "wordLists": [
+    {
+      "id": "instruction-overrides",
+      "title": "Wording that tells a model to ignore its instructions",
+      "url": "https://checker.example.org/rules/instruction-overrides-2026.11.txt",
+      "sha256": "9f2b000000000000000000000000000000000000000000000000000000000000"
+    }
+  ]
+}

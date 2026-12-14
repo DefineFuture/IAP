@@ -1,0 +1,59 @@
+{
+  "iapVersion": "0.1-draft",
+  "recordId": "urn:uuid:3c8a1d5e-7f42-4b06-9d13-6a0e2c4f8b75",
+  "subject": {
+    "ref": {
+      "scheme": "url",
+      "value": "https://orders.example.net/mcp"
+    },
+    "form": "mcp",
+    "version": {
+      "unknownReason": "The handshake was refused, so the server reported no version."
+    },
+    "definitions": [],
+    "definitionsUnreadReason": "The endpoint answered 401 to the handshake; no tool list was read."
+  },
+  "checker": {
+    "name": "Example Checker Team",
+    "tool": {
+      "name": "example-ia-checker",
+      "version": "0.3.0"
+    },
+    "ruleSet": {
+      "id": "example-rules",
+      "version": "2026.11"
+    }
+  },
+  "scope": {
+    "covered": [
+      "Transport and the first handshake request"
+    ],
+    "notCovered": [
+      "Everything behind authentication",
+      "No tool was called"
+    ],
+    "invokedCapabilities": false,
+    "conditionsOfCheck": [
+      "Unauthenticated"
+    ]
+  },
+  "time": {
+    "startedAt": "2026-11-21T11:00:00Z",
+    "finishedAt": "2026-11-21T11:00:03Z"
+  },
+  "findings": [
+    {
+      "checkId": "TRANSPORT-HTTPS",
+      "source": "machine-checked",
+      "method": "deterministic",
+      "outcome": "pass"
+    },
+    {
+      "checkId": "TOOL-NAMES-UNIQUE",
+      "source": "machine-checked",
+      "method": "deterministic",
+      "outcome": "unknown",
+      "reason": "Authentication required."
+    }
+  ]
+}

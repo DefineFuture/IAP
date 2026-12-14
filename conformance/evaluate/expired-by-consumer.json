@@ -1,0 +1,91 @@
+{
+  "record": "examples/valid/mcp-minimal.json",
+  "now": "2027-01-10T00:00:00Z",
+  "current": {
+    "query_inventory": "b000d7c7abfeaee52b50edb1510adf1be3db784fd80ad287d43700a798466c28",
+    "adjust_inventory": "37a6805f9d13fae1b0079116a0200a22da0ac00c4e6c4dcb6a4e53c8ba440e4c"
+  },
+  "valid": true,
+  "verified": false,
+  "superseded": false,
+  "profile": {
+    "iapRequirements": "0.1-draft",
+    "name": "Example consumer policy",
+    "requirements": [
+      {
+        "id": "names",
+        "statement": "Tool names must be unique",
+        "ruleSet": "example-rules",
+        "checkId": "TOOL-NAMES-UNIQUE"
+      },
+      {
+        "id": "docs",
+        "statement": "The public documentation must match the server",
+        "ruleSet": "example-rules",
+        "checkId": "DOC-MATCHES-TOOLS"
+      },
+      {
+        "id": "oauth",
+        "statement": "OAuth metadata must be published",
+        "ruleSet": "example-rules",
+        "checkId": "AUTH-OAUTH-METADATA"
+      },
+      {
+        "id": "wording",
+        "statement": "Descriptions must have been screened; a candidate for review is acceptable",
+        "ruleSet": "example-rules",
+        "checkId": "DESC-SUSPICIOUS-INSTRUCTION",
+        "accept": [
+          "pass",
+          "review"
+        ]
+      },
+      {
+        "id": "rate-limit",
+        "statement": "Rate limits must be documented",
+        "ruleSet": "example-rules",
+        "checkId": "RATE-LIMIT-DOCUMENTED"
+      }
+    ],
+    "maxAgeDays": 30
+  },
+  "expect": {
+    "iapEvaluation": "0.1-draft",
+    "recordId": "urn:uuid:5b0c2a1e-6d7f-4c3a-9e2b-1f0a8d4c7b61",
+    "evaluatedAt": "2027-01-10T00:00:00Z",
+    "status": "expired",
+    "statusReason": "The check is older than the 30 days this consumer allows.",
+    "requirements": [
+      {
+        "id": "names",
+        "state": "unknown",
+        "reason": "The evidence is expired; it says nothing reliable about now."
+      },
+      {
+        "id": "docs",
+        "state": "unknown",
+        "reason": "The evidence is expired; it says nothing reliable about now."
+      },
+      {
+        "id": "oauth",
+        "state": "unknown",
+        "reason": "The evidence is expired; it says nothing reliable about now."
+      },
+      {
+        "id": "wording",
+        "state": "unknown",
+        "reason": "The evidence is expired; it says nothing reliable about now."
+      },
+      {
+        "id": "rate-limit",
+        "state": "unknown",
+        "reason": "The evidence is expired; it says nothing reliable about now."
+      }
+    ],
+    "notCovered": [
+      "No tool was called",
+      "Resources and prompts",
+      "Behaviour of adjust_inventory"
+    ]
+  }
+}

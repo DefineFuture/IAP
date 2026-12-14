@@ -1,0 +1,19 @@
+{
+  "iapIndex": "0.1-draft",
+  "publisher": {
+    "name": "Example Logistics Ltd."
+  },
+  "updatedAt": "2026-11-21T12:00:00Z",
+  "pointers": [
+    {
+      "url": "http://checker.example.org/.well-known/iap.json",
+      "publisher": "Example Checker Team",
+      "about": [
+        {
+          "scheme": "url",
+          "value": "https://inventory.example.com/mcp"
+        }
+      ]
+    }
+  ]
+}

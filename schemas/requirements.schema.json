@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://capalens.com/iap/schema/requirements/0.1-draft",
+  "title": "IAP consumer requirements (IAP-5, draft 0.1)",
+  "description": "What one consumer asks of evidence before it relies on it. Written by the consumer, for the consumer: it is the consumer's own policy, not a property of any subject. Draft: not a standard.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["iapRequirements", "name", "requirements"],
+  "properties": {
+    "iapRequirements": {"const": "0.1-draft"},
+    "name": {"$ref": "#/$defs/text"},
+    "requireSignature": {"description": "true: only a record inside an envelope that verifies with a key the consumer accepts counts.", "type": "boolean"},
+    "maxAgeDays": {"description": "Evidence finished longer ago than this is treated as expired.", "type": "integer", "minimum": 1, "maximum": 3650},
+    "requirements": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "statement", "ruleSet", "checkId"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,99}$"},
+          "statement": {"description": "The requirement in the consumer's own words.", "$ref": "#/$defs/text"},
+          "ruleSet": {"description": "The rule set whose check answers it.", "$ref": "#/$defs/text"},
+          "checkId": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,99}$"},
+          "accept": {
+            "description": "Outcomes that satisfy the requirement. Default: pass only. fail can never be accepted.",
+            "type": "array", "minItems": 1, "uniqueItems": true,
+            "items": {"enum": ["pass", "review", "unknown", "skip"]}
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "text": {"type": "string", "minLength": 1, "maxLength": 2000}
+  }
+}

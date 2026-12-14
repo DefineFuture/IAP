@@ -1,0 +1,90 @@
+{
+  "record": "examples/valid/mcp-full.json",
+  "now": "2026-12-01T00:00:00Z",
+  "current": {
+    "query_inventory": "b000d7c7abfeaee52b50edb1510adf1be3db784fd80ad287d43700a798466c28",
+    "adjust_inventory": "37a6805f9d13fae1b0079116a0200a22da0ac00c4e6c4dcb6a4e53c8ba440e4c"
+  },
+  "valid": true,
+  "verified": false,
+  "superseded": false,
+  "profile": {
+    "iapRequirements": "0.1-draft",
+    "name": "Example consumer policy",
+    "requirements": [
+      {
+        "id": "names",
+        "statement": "Tool names must be unique",
+        "ruleSet": "other-rules",
+        "checkId": "TOOL-NAMES-UNIQUE"
+      },
+      {
+        "id": "docs",
+        "statement": "The public documentation must match the server",
+        "ruleSet": "other-rules",
+        "checkId": "DOC-MATCHES-TOOLS"
+      },
+      {
+        "id": "oauth",
+        "statement": "OAuth metadata must be published",
+        "ruleSet": "other-rules",
+        "checkId": "AUTH-OAUTH-METADATA"
+      },
+      {
+        "id": "wording",
+        "statement": "Descriptions must have been screened; a candidate for review is acceptable",
+        "ruleSet": "other-rules",
+        "checkId": "DESC-SUSPICIOUS-INSTRUCTION",
+        "accept": [
+          "pass",
+          "review"
+        ]
+      },
+      {
+        "id": "rate-limit",
+        "statement": "Rate limits must be documented",
+        "ruleSet": "other-rules",
+        "checkId": "RATE-LIMIT-DOCUMENTED"
+      }
+    ]
+  },
+  "expect": {
+    "iapEvaluation": "0.1-draft",
+    "recordId": "urn:uuid:9a4e7c20-3b1d-4f58-8a6c-2e5d0b9f1c34",
+    "evaluatedAt": "2026-12-01T00:00:00Z",
+    "status": "current",
+    "statusReason": "The record is about the definitions at hand and within its period.",
+    "requirements": [
+      {
+        "id": "names",
+        "state": "unknown",
+        "reason": "The record uses another rule set."
+      },
+      {
+        "id": "docs",
+        "state": "unknown",
+        "reason": "The record uses another rule set."
+      },
+      {
+        "id": "oauth",
+        "state": "unknown",
+        "reason": "The record uses another rule set."
+      },
+      {
+        "id": "wording",
+        "state": "unknown",
+        "reason": "The record uses another rule set."
+      },
+      {
+        "id": "rate-limit",
+        "state": "unknown",
+        "reason": "The record uses another rule set."
+      }
+    ],
+    "notCovered": [
+      "No tool was called",
+      "Resources and prompts",
+      "Behaviour of adjust_inventory"
+    ]
+  }
+}

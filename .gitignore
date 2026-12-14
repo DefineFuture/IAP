@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# reading copies, rebuilt by tools/publish_release.py
+release/
+
+# private keys never belong in the repository (the only keys here are the published test keys)
+*signing-key*.json
+*private-key*.json
+*.key
+*.pem

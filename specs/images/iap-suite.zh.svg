@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" role="img" aria-label="IAP 的文件体系">
+<title>IAP 的文件体系</title>
+<defs><marker id="arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1D4ED8"/></marker><marker id="arr-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0F766E"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#15803D"/></marker><marker id="arr-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C2410C"/></marker><marker id="arr-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B45309"/></marker><marker id="arr-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6B7280"/></marker></defs>
+<rect width="1200" height="640" fill="#FFFFFF"/>
+<text x="40" y="40" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="22" fill="#1F2937" text-anchor="start" font-weight="bold">IAP 的文件体系</text>
+<text x="40" y="66" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#4B5563" text-anchor="start" font-weight="normal">十份文件，共用一个版本号。每份可以单独实现</text>
+<rect x="40" y="96" width="1120" height="96" rx="12" fill="#FFFFFF" stroke="#0F766E" stroke-width="3"/>
+<path d="M41.5,136 V109 a11.5,11.5 0 0 1 11.5,-11.5 H1147 a11.5,11.5 0 0 1 11.5,11.5 V136 z" fill="#CCFBF1"/>
+<text x="600.0" y="122.12" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="17.0" fill="#0F766E" text-anchor="middle" font-weight="bold">IAP　总纲</text>
+<text x="600.0" y="166.0" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="14.0" fill="#1F2937" text-anchor="middle" font-weight="normal">十二条原则 · 角色 · 对象 · 操作 · 流程 · 与现有协议的关系</text>
+<rect x="40.0" y="212" width="265.0" height="128" rx="12" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="2"/>
+<path d="M41.5,250 V225 a11.5,11.5 0 0 1 11.5,-11.5 H292.0 a11.5,11.5 0 0 1 11.5,11.5 V250 z" fill="#DBEAFE"/>
+<text x="172.5" y="236.58" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5" fill="#1D4ED8" text-anchor="middle" font-weight="bold">IA-1　术语与标识</text>
+<text x="172.5" y="279.5" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">什么算智能接入</text>
+<text x="172.5" y="304.75" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">形态、动作、怎样指明一条接入</text>
+<rect x="325.0" y="212" width="265.0" height="128" rx="12" fill="#FFFFFF" stroke="#15803D" stroke-width="2"/>
+<path d="M326.5,250 V225 a11.5,11.5 0 0 1 11.5,-11.5 H577.0 a11.5,11.5 0 0 1 11.5,11.5 V250 z" fill="#DCFCE7"/>
+<text x="457.5" y="236.58" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5" fill="#15803D" text-anchor="middle" font-weight="bold">IAP-1　证据记录</text>
+<text x="457.5" y="279.5" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">一次检查的完整记录</text>
+<text x="457.5" y="304.75" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">对谁、谁查的、查了什么、没查什么</text>
+<rect x="610.0" y="212" width="265.0" height="128" rx="12" fill="#FFFFFF" stroke="#15803D" stroke-width="2"/>
+<path d="M611.5,250 V225 a11.5,11.5 0 0 1 11.5,-11.5 H862.0 a11.5,11.5 0 0 1 11.5,11.5 V250 z" fill="#DCFCE7"/>
+<text x="742.5" y="236.58" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5" fill="#15803D" text-anchor="middle" font-weight="bold">IAP-6　检查项目录</text>
+<text x="742.5" y="279.5" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">规则集公开成数据</text>
+<text x="742.5" y="304.75" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">每一项看的是什么性质</text>
+<rect x="895.0" y="212" width="265.0" height="128" rx="12" fill="#FFFFFF" stroke="#15803D" stroke-width="2"/>
+<path d="M896.5,250 V225 a11.5,11.5 0 0 1 11.5,-11.5 H1147.0 a11.5,11.5 0 0 1 11.5,11.5 V250 z" fill="#DCFCE7"/>
+<text x="1027.5" y="236.58" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5" fill="#15803D" text-anchor="middle" font-weight="bold">IAP-7　回应、更正与披露</text>
+<text x="1027.5" y="279.5" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">被检查的一方怎样回应</text>
+<text x="1027.5" y="304.75" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">未修复的问题怎样披露</text>
+<rect x="40.0" y="360" width="360.0" height="128" rx="12" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+<path d="M41.5,398 V373 a11.5,11.5 0 0 1 11.5,-11.5 H387.0 a11.5,11.5 0 0 1 11.5,11.5 V398 z" fill="#FEF3C7"/>
+<text x="220.0" y="384.58" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5" fill="#B45309" text-anchor="middle" font-weight="bold">IAP-2　签名</text>
+<text x="220.0" y="427.5" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">in-toto 声明、DSSE 信封</text>
+<text x="220.0" y="452.75" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">证明来源和完整性，不证明内容为真</text>
+<rect x="420.0" y="360" width="360.0" height="128" rx="12" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+<path d="M421.5,398 V373 a11.5,11.5 0 0 1 11.5,-11.5 H767.0 a11.5,11.5 0 0 1 11.5,11.5 V398 z" fill="#FEF3C7"/>
+<text x="600.0" y="384.58" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5" fill="#B45309" text-anchor="middle" font-weight="bold">IAP-3　发现与传输</text>
+<text x="600.0" y="427.5" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">静态文件和索引</text>
+<text x="600.0" y="452.75" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">不需要运行任何服务</text>
+<rect x="800.0" y="360" width="360.0" height="128" rx="12" fill="#FFFFFF" stroke="#C2410C" stroke-width="2"/>
+<path d="M801.5,398 V373 a11.5,11.5 0 0 1 11.5,-11.5 H1147.0 a11.5,11.5 0 0 1 11.5,11.5 V398 z" fill="#FFEDD5"/>
+<text x="980.0" y="384.58" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5" fill="#C2410C" text-anchor="middle" font-weight="bold">IAP-5　使用方处理模型</text>
+<text x="980.0" y="427.5" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">证据现在还能不能用</text>
+<text x="980.0" y="452.75" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">逐条评估，怎样呈现给人和模型</text>
+<rect x="40.0" y="508" width="550.0" height="100" rx="12" fill="#FFFFFF" stroke="#6B7280" stroke-width="2"/>
+<path d="M41.5,546 V521 a11.5,11.5 0 0 1 11.5,-11.5 H577.0 a11.5,11.5 0 0 1 11.5,11.5 V546 z" fill="#F3F4F6"/>
+<text x="315.0" y="532.58" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5" fill="#6B7280" text-anchor="middle" font-weight="bold">IAP-4　一致性与测试</text>
+<text x="315.0" y="575.5" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">七个角色，105 个测试向量条目；不设认证</text>
+<rect x="610.0" y="508" width="550.0" height="100" rx="12" fill="#FFFFFF" stroke="#6B7280" stroke-width="2"/>
+<path d="M611.5,546 V521 a11.5,11.5 0 0 1 11.5,-11.5 H1147.0 a11.5,11.5 0 0 1 11.5,11.5 V546 z" fill="#F3F4F6"/>
+<text x="885.0" y="532.58" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5" fill="#6B7280" text-anchor="middle" font-weight="bold">IAP-0　治理与流程</text>
+<text x="885.0" y="575.5" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">成熟度阶段、版本、修改流程、名称与许可</text>
+</svg>

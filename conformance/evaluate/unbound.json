@@ -1,0 +1,86 @@
+{
+  "record": "examples/valid/mcp-unreachable.json",
+  "now": "2026-12-01T00:00:00Z",
+  "current": {},
+  "valid": true,
+  "verified": false,
+  "superseded": false,
+  "profile": {
+    "iapRequirements": "0.1-draft",
+    "name": "Example consumer policy",
+    "requirements": [
+      {
+        "id": "names",
+        "statement": "Tool names must be unique",
+        "ruleSet": "example-rules",
+        "checkId": "TOOL-NAMES-UNIQUE"
+      },
+      {
+        "id": "docs",
+        "statement": "The public documentation must match the server",
+        "ruleSet": "example-rules",
+        "checkId": "DOC-MATCHES-TOOLS"
+      },
+      {
+        "id": "oauth",
+        "statement": "OAuth metadata must be published",
+        "ruleSet": "example-rules",
+        "checkId": "AUTH-OAUTH-METADATA"
+      },
+      {
+        "id": "wording",
+        "statement": "Descriptions must have been screened; a candidate for review is acceptable",
+        "ruleSet": "example-rules",
+        "checkId": "DESC-SUSPICIOUS-INSTRUCTION",
+        "accept": [
+          "pass",
+          "review"
+        ]
+      },
+      {
+        "id": "rate-limit",
+        "statement": "Rate limits must be documented",
+        "ruleSet": "example-rules",
+        "checkId": "RATE-LIMIT-DOCUMENTED"
+      }
+    ]
+  },
+  "expect": {
+    "iapEvaluation": "0.1-draft",
+    "recordId": "urn:uuid:3c8a1d5e-7f42-4b06-9d13-6a0e2c4f8b75",
+    "evaluatedAt": "2026-12-01T00:00:00Z",
+    "status": "unbound",
+    "statusReason": "The record read no definition: The endpoint answered 401 to the handshake; no tool list was read.",
+    "requirements": [
+      {
+        "id": "names",
+        "state": "unknown",
+        "reason": "The evidence is unbound; it says nothing reliable about now."
+      },
+      {
+        "id": "docs",
+        "state": "unknown",
+        "reason": "The evidence is unbound; it says nothing reliable about now."
+      },
+      {
+        "id": "oauth",
+        "state": "unknown",
+        "reason": "The evidence is unbound; it says nothing reliable about now."
+      },
+      {
+        "id": "wording",
+        "state": "unknown",
+        "reason": "The evidence is unbound; it says nothing reliable about now."
+      },
+      {
+        "id": "rate-limit",
+        "state": "unknown",
+        "reason": "The evidence is unbound; it says nothing reliable about now."
+      }
+    ],
+    "notCovered": [
+      "Everything behind authentication",
+      "No tool was called"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "adjust_inventory",
+  "description": "Change the stock level of one item. Writes to the inventory database.",
+  "inputSchema": {
+    "type": "object",
+    "required": [
+      "sku",
+      "delta"
+    ],
+    "properties": {
+      "sku": {
+        "type": "string"
+      },
+      "delta": {
+        "type": "integer"
+      }
+    }
+  },
+  "annotations": {
+    "readOnlyHint": false,
+    "destructiveHint": true
+  }
+}

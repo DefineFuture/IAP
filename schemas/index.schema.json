@@ -1,0 +1,404 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://capalens.com/iap/schema/index/0.1-draft",
+  "title": "IAP index (IAP-3, draft 0.1)",
+  "description": "A list of records and where to fetch them, or pointers to other indexes. It carries no evaluation, ranking or summary of any subject. Draft: not a standard.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "iapIndex",
+    "publisher",
+    "updatedAt"
+  ],
+  "anyOf": [
+    {
+      "required": [
+        "records"
+      ]
+    },
+    {
+      "required": [
+        "pointers"
+      ]
+    }
+  ],
+  "properties": {
+    "iapIndex": {
+      "const": "0.1-draft"
+    },
+    "publisher": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name"
+      ],
+      "properties": {
+        "name": {
+          "$ref": "#/$defs/text"
+        },
+        "url": {
+          "$ref": "#/$defs/httpsUrl"
+        }
+      }
+    },
+    "updatedAt": {
+      "$ref": "#/$defs/timestamp"
+    },
+    "keys": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/key"
+      }
+    },
+    "records": {
+      "type": "array",
+      "maxItems": 1000,
+      "items": {
+        "$ref": "#/$defs/entry"
+      }
+    },
+    "pointers": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/pointer"
+      }
+    },
+    "next": {
+      "$ref": "#/$defs/location"
+    },
+    "contact": {
+      "description": "Where to reach the publisher of this index about the records in it.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 2048
+    },
+    "catalogues": {
+      "description": "The check catalogues (IAP-6) of the rule sets the listed records use.",
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/catalogueEntry"
+      }
+    }
+  },
+  "$defs": {
+    "text": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 2000
+    },
+    "timestamp": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+    },
+    "recordId": {
+      "type": "string",
+      "pattern": "^urn:uuid:[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "httpsUrl": {
+      "type": "string",
+      "pattern": "^https://[^\\s]+$",
+      "maxLength": 2048
+    },
+    "location": {
+      "description": "An https URL, or a relative reference resolved against the index's own location.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 2048,
+      "pattern": "^(https://[^\\s]+|(?![A-Za-z][A-Za-z0-9+.-]*:)[^\\s]+)$"
+    },
+    "reference": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "scheme",
+        "value"
+      ],
+      "properties": {
+        "scheme": {
+          "enum": [
+            "mcp-registry-name",
+            "url",
+            "purl",
+            "repo-path"
+          ]
+        },
+        "value": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        }
+      }
+    },
+    "form": {
+      "enum": [
+        "mcp",
+        "a2a",
+        "skill",
+        "ai_plugin",
+        "web_api",
+        "sdk",
+        "cli",
+        "event_webhook",
+        "message_protocol",
+        "database",
+        "file_storage",
+        "browser_automation",
+        "desktop_rpa",
+        "gateway",
+        "device_control"
+      ]
+    },
+    "file": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "url",
+        "sha256"
+      ],
+      "properties": {
+        "url": {
+          "$ref": "#/$defs/location"
+        },
+        "sha256": {
+          "$ref": "#/$defs/sha256"
+        }
+      }
+    },
+    "key": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "keyid",
+        "alg",
+        "publicKey",
+        "notBefore"
+      ],
+      "properties": {
+        "keyid": {
+          "$ref": "#/$defs/sha256"
+        },
+        "alg": {
+          "const": "ed25519"
+        },
+        "publicKey": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9+/]{43}=$"
+        },
+        "notBefore": {
+          "$ref": "#/$defs/timestamp"
+        },
+        "notAfter": {
+          "$ref": "#/$defs/timestamp"
+        },
+        "revoked": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "at",
+            "reason"
+          ],
+          "properties": {
+            "at": {
+              "$ref": "#/$defs/timestamp"
+            },
+            "reason": {
+              "$ref": "#/$defs/text"
+            }
+          }
+        }
+      }
+    },
+    "entry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "recordId",
+        "subject",
+        "finishedAt",
+        "status"
+      ],
+      "anyOf": [
+        {
+          "required": [
+            "record"
+          ]
+        },
+        {
+          "required": [
+            "envelope"
+          ]
+        }
+      ],
+      "properties": {
+        "recordId": {
+          "$ref": "#/$defs/recordId"
+        },
+        "subject": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "ref",
+            "form"
+          ],
+          "properties": {
+            "ref": {
+              "$ref": "#/$defs/reference"
+            },
+            "form": {
+              "$ref": "#/$defs/form"
+            }
+          }
+        },
+        "finishedAt": {
+          "$ref": "#/$defs/timestamp"
+        },
+        "validUntil": {
+          "$ref": "#/$defs/timestamp"
+        },
+        "status": {
+          "enum": [
+            "current",
+            "superseded",
+            "withdrawn"
+          ]
+        },
+        "supersededBy": {
+          "$ref": "#/$defs/recordId"
+        },
+        "record": {
+          "$ref": "#/$defs/file"
+        },
+        "envelope": {
+          "$ref": "#/$defs/file"
+        },
+        "responses": {
+          "description": "Responses (IAP-7) the publisher of this index received about the record. Listed as received, never edited.",
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/responseEntry"
+          }
+        }
+      },
+      "if": {
+        "required": [
+          "status"
+        ],
+        "properties": {
+          "status": {
+            "const": "superseded"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "supersededBy"
+        ]
+      },
+      "else": {
+        "not": {
+          "required": [
+            "supersededBy"
+          ]
+        }
+      }
+    },
+    "pointer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "url"
+      ],
+      "properties": {
+        "url": {
+          "$ref": "#/$defs/httpsUrl"
+        },
+        "publisher": {
+          "$ref": "#/$defs/text"
+        },
+        "about": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/reference"
+          }
+        }
+      }
+    },
+    "catalogueEntry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ruleSet",
+        "url",
+        "sha256"
+      ],
+      "properties": {
+        "ruleSet": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "version"
+          ],
+          "properties": {
+            "id": {
+              "$ref": "#/$defs/text"
+            },
+            "version": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 100
+            }
+          }
+        },
+        "url": {
+          "$ref": "#/$defs/location"
+        },
+        "sha256": {
+          "$ref": "#/$defs/sha256"
+        }
+      }
+    },
+    "responseEntry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "responseId",
+        "from",
+        "kind",
+        "url",
+        "sha256"
+      ],
+      "properties": {
+        "responseId": {
+          "$ref": "#/$defs/recordId"
+        },
+        "from": {
+          "enum": [
+            "publisher",
+            "checker",
+            "other"
+          ]
+        },
+        "kind": {
+          "enum": [
+            "acknowledge",
+            "dispute",
+            "fixed",
+            "context"
+          ]
+        },
+        "url": {
+          "$ref": "#/$defs/location"
+        },
+        "sha256": {
+          "$ref": "#/$defs/sha256"
+        }
+      }
+    }
+  }
+}

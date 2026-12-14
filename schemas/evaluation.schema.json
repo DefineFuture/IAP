@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://capalens.com/iap/schema/evaluation/0.1-draft",
+  "title": "IAP evaluation (IAP-5, draft 0.1)",
+  "description": "What one record says about the consumer's requirements at one moment. It has no overall verdict: whether to connect is decided by the consumer, outside this document. Draft: not a standard.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["iapEvaluation", "recordId", "evaluatedAt", "status", "requirements", "notCovered"],
+  "properties": {
+    "iapEvaluation": {"const": "0.1-draft"},
+    "recordId": {"type": ["string", "null"]},
+    "evaluatedAt": {"$ref": "#/$defs/timestamp"},
+    "status": {"enum": ["invalid", "unverified", "withdrawn", "superseded", "unbound", "stale", "expired", "current"]},
+    "statusReason": {"$ref": "#/$defs/text"},
+    "requirements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "state", "reason"],
+        "properties": {
+          "id": {"type": "string"},
+          "state": {"enum": ["satisfied", "unsatisfied", "unknown"]},
+          "reason": {"$ref": "#/$defs/text"},
+          "outcomes": {"type": "array", "items": {"enum": ["pass", "fail", "review", "unknown", "skip"]}}
+        }
+      }
+    },
+    "notCovered": {"description": "Copied from the record so that it travels with every evaluation.", "type": "array", "items": {"$ref": "#/$defs/text"}}
+  },
+  "$defs": {
+    "text": {"type": "string", "minLength": 1, "maxLength": 2000},
+    "timestamp": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"}
+  }
+}

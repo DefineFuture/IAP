@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="连接之前的处理">
+<title>连接之前的处理</title>
+<defs><marker id="arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1D4ED8"/></marker><marker id="arr-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0F766E"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#15803D"/></marker><marker id="arr-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C2410C"/></marker><marker id="arr-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B45309"/></marker><marker id="arr-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6B7280"/></marker></defs>
+<rect width="1200" height="400" fill="#FFFFFF"/>
+<text x="40" y="40" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="22" fill="#1F2937" text-anchor="start" font-weight="bold">连接之前的处理</text>
+<text x="40" y="66" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#4B5563" text-anchor="start" font-weight="normal">六步按顺序做。第三步不能省：记录存在，不说明它针对的是眼前这份定义</text>
+<rect x="40" y="104" width="160" height="164" rx="12" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="2"/>
+<path d="M41.5,148 V117 a11.5,11.5 0 0 1 11.5,-11.5 H187 a11.5,11.5 0 0 1 11.5,11.5 V148 z" fill="#DBEAFE"/>
+<text x="120.0" y="131.76" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#1D4ED8" text-anchor="middle" font-weight="bold">1　校验</text>
+<text x="120.0" y="177.5" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">是不是一条写法正确</text>
+<text x="120.0" y="197.75" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">的记录</text>
+<line x1="204" y1="186.0" x2="228" y2="186.0" stroke="#6B7280" stroke-width="2.0" marker-end="url(#arr-gray)"/>
+<rect x="232" y="104" width="160" height="164" rx="12" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="2"/>
+<path d="M233.5,148 V117 a11.5,11.5 0 0 1 11.5,-11.5 H379 a11.5,11.5 0 0 1 11.5,11.5 V148 z" fill="#DBEAFE"/>
+<text x="312.0" y="131.76" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#1D4ED8" text-anchor="middle" font-weight="bold">2　验证</text>
+<text x="312.0" y="177.5" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">要求签名时：出自我</text>
+<text x="312.0" y="197.75" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">接受的密钥吗</text>
+<line x1="396" y1="186.0" x2="420" y2="186.0" stroke="#6B7280" stroke-width="2.0" marker-end="url(#arr-gray)"/>
+<rect x="424" y="104" width="160" height="164" rx="12" fill="#FFFFFF" stroke="#0F766E" stroke-width="3"/>
+<path d="M425.5,148 V117 a11.5,11.5 0 0 1 11.5,-11.5 H571 a11.5,11.5 0 0 1 11.5,11.5 V148 z" fill="#CCFBF1"/>
+<text x="504.0" y="131.76" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#0F766E" text-anchor="middle" font-weight="bold">3　比对</text>
+<text x="504.0" y="177.5" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">重新计算现在的定义</text>
+<text x="504.0" y="197.75" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">摘要，与记录比较</text>
+<line x1="588" y1="186.0" x2="612" y2="186.0" stroke="#6B7280" stroke-width="2.0" marker-end="url(#arr-gray)"/>
+<rect x="616" y="104" width="160" height="164" rx="12" fill="#FFFFFF" stroke="#0F766E" stroke-width="2"/>
+<path d="M617.5,148 V117 a11.5,11.5 0 0 1 11.5,-11.5 H763 a11.5,11.5 0 0 1 11.5,11.5 V148 z" fill="#CCFBF1"/>
+<text x="696.0" y="131.76" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#0F766E" text-anchor="middle" font-weight="bold">4　定状态</text>
+<text x="696.0" y="177.5" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">当前、待复查、过期、</text>
+<text x="696.0" y="197.75" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">已撤回……</text>
+<line x1="780" y1="186.0" x2="804" y2="186.0" stroke="#6B7280" stroke-width="2.0" marker-end="url(#arr-gray)"/>
+<rect x="808" y="104" width="160" height="164" rx="12" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+<path d="M809.5,148 V117 a11.5,11.5 0 0 1 11.5,-11.5 H955 a11.5,11.5 0 0 1 11.5,11.5 V148 z" fill="#FEF3C7"/>
+<text x="888.0" y="131.76" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#B45309" text-anchor="middle" font-weight="bold">5　评估</text>
+<text x="888.0" y="177.5" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">对照自己的要求逐条</text>
+<text x="888.0" y="197.75" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">得出</text>
+<text x="888.0" y="218.0" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">已满足、未满足</text>
+<text x="888.0" y="238.25" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">或未知</text>
+<line x1="972" y1="186.0" x2="996" y2="186.0" stroke="#6B7280" stroke-width="2.0" marker-end="url(#arr-gray)"/>
+<rect x="1000" y="104" width="160" height="164" rx="12" fill="#FFFFFF" stroke="#C2410C" stroke-width="2"/>
+<path d="M1001.5,148 V117 a11.5,11.5 0 0 1 11.5,-11.5 H1147 a11.5,11.5 0 0 1 11.5,11.5 V148 z" fill="#FFEDD5"/>
+<text x="1080.0" y="131.76" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#C2410C" text-anchor="middle" font-weight="bold">6　呈现</text>
+<text x="1080.0" y="177.5" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">给人看，或交给模型：</text>
+<text x="1080.0" y="197.75" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">同一份内容</text>
+<text x="600.0" y="306" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#9CA3AF" text-anchor="middle" font-weight="normal">证据不是“当前”状态时，每一条要求都是未知：旧的“通过”不作数，旧的“不通过”也不作数。</text>
+<text x="600.0" y="330" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#9CA3AF" text-anchor="middle" font-weight="normal">评估里没有总的判定。连不连，由人，或由人事先设定的策略决定。</text>
+</svg>

@@ -1,0 +1,63 @@
+{
+  "iapVersion": "0.1-draft",
+  "recordId": "urn:uuid:0d3f6b7a-8c21-4e9d-b5a4-7c6e1f2a3b90",
+  "subject": {
+    "ref": {
+      "scheme": "repo-path",
+      "value": "https://git.example.org/tools/skills#release-notes"
+    },
+    "form": "skill",
+    "version": {
+      "unknownReason": "The skill carries no version; the commit is not part of the definition."
+    },
+    "definitions": [
+      {
+        "kind": "skill-definition",
+        "name": "release-notes",
+        "digest": {
+          "alg": "sha-256",
+          "value": "1f6d3b7d5a3997a1dc324b636bebe298e63be0253e18bb168092ddb0a28e4e94",
+          "canonicalization": "RFC8785"
+        }
+      }
+    ]
+  },
+  "checker": {
+    "name": "Example Checker Team",
+    "tool": {
+      "name": "example-ia-checker",
+      "version": "0.3.0"
+    },
+    "ruleSet": {
+      "id": "example-rules",
+      "version": "2026.11"
+    }
+  },
+  "scope": {
+    "covered": [
+      "Front matter of SKILL.md",
+      "List of bundled files"
+    ],
+    "notCovered": [
+      "Scripts were not run",
+      "Instructions were not followed by a model"
+    ],
+    "invokedCapabilities": false
+  },
+  "time": {
+    "startedAt": "2026-11-21T10:15:00Z",
+    "finishedAt": "2026-11-21T10:15:02Z"
+  },
+  "findings": [
+    {
+      "checkId": "SKILL-FRONTMATTER",
+      "target": "release-notes",
+      "source": "machine-checked",
+      "method": "deterministic",
+      "outcome": "pass",
+      "specRef": {
+        "title": "Agent Skills format"
+      }
+    }
+  ]
+}

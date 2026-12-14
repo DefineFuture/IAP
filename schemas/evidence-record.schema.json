@@ -1,0 +1,911 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://capalens.com/iap/schema/evidence-record/0.1-draft",
+  "title": "IAP evidence record (IAP-1, draft 0.1)",
+  "description": "One check of one Intelligent Access subject. Draft: not a standard. There is deliberately no score, grade, level or trust field.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "iapVersion",
+    "recordId",
+    "subject",
+    "checker",
+    "scope",
+    "time",
+    "findings"
+  ],
+  "properties": {
+    "iapVersion": {
+      "const": "0.1-draft"
+    },
+    "recordId": {
+      "$ref": "#/$defs/recordId"
+    },
+    "language": {
+      "$ref": "#/$defs/language"
+    },
+    "subject": {
+      "$ref": "#/$defs/subject"
+    },
+    "checker": {
+      "$ref": "#/$defs/checker"
+    },
+    "scope": {
+      "$ref": "#/$defs/scope"
+    },
+    "time": {
+      "$ref": "#/$defs/time"
+    },
+    "findings": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/finding"
+      }
+    },
+    "conditions": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/condition"
+      }
+    },
+    "declarations": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/declaration"
+      }
+    },
+    "relations": {
+      "$ref": "#/$defs/relations"
+    },
+    "attestations": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/attestation"
+      }
+    },
+    "extensions": {
+      "$ref": "#/$defs/extensions"
+    }
+  },
+  "$defs": {
+    "recordId": {
+      "type": "string",
+      "pattern": "^urn:uuid:[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$"
+    },
+    "timestamp": {
+      "type": "string",
+      "description": "RFC 3339, UTC, seconds precision.",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+    },
+    "text": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 2000
+    },
+    "digest": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "alg",
+        "value",
+        "canonicalization"
+      ],
+      "properties": {
+        "alg": {
+          "enum": [
+            "sha-256"
+          ]
+        },
+        "value": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "canonicalization": {
+          "enum": [
+            "RFC8785",
+            "raw-bytes"
+          ]
+        }
+      }
+    },
+    "reference": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "scheme",
+        "value"
+      ],
+      "properties": {
+        "scheme": {
+          "enum": [
+            "mcp-registry-name",
+            "url",
+            "purl",
+            "repo-path"
+          ]
+        },
+        "value": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        }
+      }
+    },
+    "form": {
+      "enum": [
+        "mcp",
+        "a2a",
+        "skill",
+        "ai_plugin",
+        "web_api",
+        "sdk",
+        "cli",
+        "event_webhook",
+        "message_protocol",
+        "database",
+        "file_storage",
+        "browser_automation",
+        "desktop_rpa",
+        "gateway",
+        "device_control"
+      ]
+    },
+    "action": {
+      "enum": [
+        "read",
+        "write",
+        "execute",
+        "orchestrate"
+      ]
+    },
+    "subject": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ref",
+        "form",
+        "version",
+        "definitions"
+      ],
+      "properties": {
+        "ref": {
+          "$ref": "#/$defs/reference"
+        },
+        "form": {
+          "$ref": "#/$defs/form"
+        },
+        "name": {
+          "$ref": "#/$defs/text"
+        },
+        "version": {
+          "description": "The version that was checked. When the subject reports none, say so instead of guessing.",
+          "oneOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "value"
+              ],
+              "properties": {
+                "value": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 200
+                }
+              }
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "unknownReason"
+              ],
+              "properties": {
+                "unknownReason": {
+                  "$ref": "#/$defs/text"
+                }
+              }
+            }
+          ]
+        },
+        "publisher": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "name",
+            "official"
+          ],
+          "properties": {
+            "name": {
+              "$ref": "#/$defs/text"
+            },
+            "official": {
+              "enum": [
+                "yes",
+                "no",
+                "unknown"
+              ]
+            }
+          }
+        },
+        "definitions": {
+          "description": "Digest of each definition the checks read. A changed digest marks earlier evidence as needing re-check.",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "kind",
+              "name",
+              "digest"
+            ],
+            "properties": {
+              "kind": {
+                "enum": [
+                  "mcp-tool",
+                  "mcp-resource",
+                  "mcp-prompt",
+                  "openapi-document",
+                  "agent-card",
+                  "skill-definition",
+                  "cli-help",
+                  "other"
+                ]
+              },
+              "name": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 500
+              },
+              "digest": {
+                "$ref": "#/$defs/digest"
+              }
+            }
+          }
+        },
+        "definitionsUnreadReason": {
+          "description": "Why no definition could be read. Present exactly when definitions is empty.",
+          "$ref": "#/$defs/text"
+        }
+      },
+      "if": {
+        "required": [
+          "definitions"
+        ],
+        "properties": {
+          "definitions": {
+            "maxItems": 0
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "definitionsUnreadReason"
+        ]
+      },
+      "else": {
+        "not": {
+          "required": [
+            "definitionsUnreadReason"
+          ]
+        }
+      }
+    },
+    "checker": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "tool",
+        "ruleSet"
+      ],
+      "properties": {
+        "name": {
+          "$ref": "#/$defs/text"
+        },
+        "tool": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "name",
+            "version"
+          ],
+          "properties": {
+            "name": {
+              "$ref": "#/$defs/text"
+            },
+            "version": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 100
+            }
+          }
+        },
+        "ruleSet": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "version"
+          ],
+          "properties": {
+            "id": {
+              "$ref": "#/$defs/text"
+            },
+            "version": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 100
+            },
+            "url": {
+              "$ref": "#/$defs/url"
+            },
+            "digest": {
+              "description": "Digest of the check catalogue (IAP-6) this rule set version is published as.",
+              "$ref": "#/$defs/digest"
+            }
+          }
+        },
+        "contact": {
+          "description": "Where the publisher of the subject, or anyone else, can reach the checker about this record.",
+          "$ref": "#/$defs/url"
+        },
+        "relationship": {
+          "description": "How the checker stands to the publisher of the subject. A statement of the checker; it is not a grade of the record.",
+          "enum": [
+            "independent",
+            "commissioned",
+            "self"
+          ]
+        }
+      }
+    },
+    "scope": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "covered",
+        "notCovered",
+        "invokedCapabilities"
+      ],
+      "properties": {
+        "covered": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/text"
+          }
+        },
+        "notCovered": {
+          "description": "What this check did not look at. Never empty: no check covers everything.",
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/text"
+          }
+        },
+        "invokedCapabilities": {
+          "description": "true only when the check actually called a tool, operation or command of the subject.",
+          "type": "boolean"
+        },
+        "conditionsOfCheck": {
+          "description": "Account, environment, region and similar.",
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/text"
+          }
+        }
+      }
+    },
+    "time": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "startedAt",
+        "finishedAt"
+      ],
+      "properties": {
+        "startedAt": {
+          "$ref": "#/$defs/timestamp"
+        },
+        "finishedAt": {
+          "$ref": "#/$defs/timestamp"
+        },
+        "validUntil": {
+          "$ref": "#/$defs/timestamp"
+        }
+      }
+    },
+    "evidenceItem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "summary"
+      ],
+      "properties": {
+        "summary": {
+          "$ref": "#/$defs/text"
+        },
+        "digest": {
+          "$ref": "#/$defs/digest"
+        },
+        "url": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 2048
+        }
+      }
+    },
+    "finding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "checkId",
+        "source",
+        "method",
+        "outcome"
+      ],
+      "properties": {
+        "checkId": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,99}$"
+        },
+        "title": {
+          "$ref": "#/$defs/text"
+        },
+        "target": {
+          "description": "Name of one entry in subject.definitions; absent when the check concerns the whole subject.",
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        },
+        "source": {
+          "enum": [
+            "documentation-reviewed",
+            "machine-checked",
+            "human-verified"
+          ]
+        },
+        "method": {
+          "enum": [
+            "deterministic",
+            "heuristic",
+            "model",
+            "manual"
+          ]
+        },
+        "outcome": {
+          "enum": [
+            "pass",
+            "fail",
+            "review",
+            "unknown",
+            "skip"
+          ]
+        },
+        "reason": {
+          "$ref": "#/$defs/text"
+        },
+        "specRef": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "title"
+          ],
+          "properties": {
+            "title": {
+              "$ref": "#/$defs/text"
+            },
+            "url": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 2048
+            },
+            "section": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 200
+            },
+            "requirement": {
+              "description": "How strongly the cited text requires the property. It describes the cited text, not the subject.",
+              "enum": [
+                "must",
+                "should",
+                "informative"
+              ]
+            }
+          }
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidenceItem"
+          }
+        },
+        "verifiedBy": {
+          "description": "Who signed off; required for human-verified findings.",
+          "$ref": "#/$defs/text"
+        },
+        "disclosure": {
+          "description": "Present when details are held back, e.g. a weakness the publisher has not fixed yet.",
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "detail",
+            "reason"
+          ],
+          "properties": {
+            "detail": {
+              "const": "withheld"
+            },
+            "reason": {
+              "$ref": "#/$defs/text"
+            },
+            "until": {
+              "$ref": "#/$defs/timestamp"
+            }
+          }
+        }
+      },
+      "allOf": [
+        {
+          "description": "A heuristic screen and a language model never yield fail.",
+          "if": {
+            "required": [
+              "method"
+            ],
+            "properties": {
+              "method": {
+                "enum": [
+                  "heuristic",
+                  "model"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "outcome": {
+                "enum": [
+                  "pass",
+                  "review",
+                  "unknown",
+                  "skip"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "description": "unknown and skip must say why.",
+          "if": {
+            "required": [
+              "outcome"
+            ],
+            "properties": {
+              "outcome": {
+                "enum": [
+                  "unknown",
+                  "skip"
+                ]
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "reason"
+            ]
+          }
+        },
+        {
+          "description": "fail and review must carry evidence.",
+          "if": {
+            "required": [
+              "outcome"
+            ],
+            "properties": {
+              "outcome": {
+                "enum": [
+                  "fail",
+                  "review"
+                ]
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "evidence"
+            ],
+            "properties": {
+              "evidence": {
+                "minItems": 1
+              }
+            }
+          }
+        },
+        {
+          "description": "A human-verified finding names who verified it and uses the manual method.",
+          "if": {
+            "required": [
+              "source"
+            ],
+            "properties": {
+              "source": {
+                "const": "human-verified"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "verifiedBy"
+            ],
+            "properties": {
+              "method": {
+                "const": "manual"
+              }
+            }
+          }
+        },
+        {
+          "description": "A machine-checked finding is not manual.",
+          "if": {
+            "required": [
+              "source"
+            ],
+            "properties": {
+              "source": {
+                "const": "machine-checked"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "method": {
+                "enum": [
+                  "deterministic",
+                  "heuristic",
+                  "model"
+                ]
+              }
+            }
+          }
+        }
+      ]
+    },
+    "condition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "statement",
+        "state"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,99}$"
+        },
+        "statement": {
+          "$ref": "#/$defs/text"
+        },
+        "state": {
+          "enum": [
+            "met",
+            "unmet",
+            "unknown"
+          ]
+        },
+        "basis": {
+          "description": "checkId values of the findings that support the state.",
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "reason": {
+          "$ref": "#/$defs/text"
+        }
+      },
+      "allOf": [
+        {
+          "description": "met and unmet must point at findings.",
+          "if": {
+            "required": [
+              "state"
+            ],
+            "properties": {
+              "state": {
+                "enum": [
+                  "met",
+                  "unmet"
+                ]
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "basis"
+            ],
+            "properties": {
+              "basis": {
+                "minItems": 1
+              }
+            }
+          }
+        },
+        {
+          "description": "unknown must say why.",
+          "if": {
+            "required": [
+              "state"
+            ],
+            "properties": {
+              "state": {
+                "const": "unknown"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "reason"
+            ]
+          }
+        }
+      ]
+    },
+    "declaration": {
+      "description": "Information the existing description formats lack. Always self-declared: a statement, not an observation.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "about",
+        "source",
+        "declaredBy"
+      ],
+      "minProperties": 4,
+      "properties": {
+        "about": {
+          "description": "Name of one entry in subject.definitions, or \"*\" for the whole subject.",
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        },
+        "source": {
+          "const": "self-declared"
+        },
+        "declaredBy": {
+          "$ref": "#/$defs/text"
+        },
+        "actions": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/action"
+          }
+        },
+        "sideEffects": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/text"
+          }
+        },
+        "dataCategories": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/text"
+          }
+        },
+        "requiredPermissions": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/text"
+          }
+        },
+        "requiresConfirmation": {
+          "type": "boolean"
+        },
+        "returnsExternalContent": {
+          "description": "Results may contain content the publisher does not control.",
+          "type": "boolean"
+        },
+        "sendsDataExternally": {
+          "description": "Data given to it may leave the publisher's systems.",
+          "type": "boolean"
+        }
+      }
+    },
+    "relations": {
+      "type": "object",
+      "additionalProperties": false,
+      "minProperties": 1,
+      "properties": {
+        "supersedes": {
+          "$ref": "#/$defs/recordId"
+        },
+        "withdrawn": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "at",
+            "reason"
+          ],
+          "properties": {
+            "at": {
+              "$ref": "#/$defs/timestamp"
+            },
+            "reason": {
+              "$ref": "#/$defs/text"
+            }
+          }
+        }
+      }
+    },
+    "extensions": {
+      "description": "Namespaced additions. Keys are reverse-DNS names. A consumer ignores keys it does not know and keeps them when it passes the record on.",
+      "type": "object",
+      "propertyNames": {
+        "allOf": [
+          {
+            "pattern": "^[a-z0-9-]+(\\.[a-z0-9-]+)+$"
+          },
+          {
+            "not": {
+              "pattern": "(^|\\.)(score|grade|rating|level|trust|trusted|trustlevel|badge|certified)$"
+            }
+          }
+        ]
+      }
+    },
+    "language": {
+      "description": "BCP 47 tag of the free text in this record, e.g. en or zh-CN.",
+      "type": "string",
+      "pattern": "^[A-Za-z]{2,3}(-[A-Za-z0-9]{2,8})*$"
+    },
+    "url": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 2048
+    },
+    "attestation": {
+      "description": "A certificate, audit or test report issued by someone else. Referred to as stated; this record does not verify it.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "title",
+        "issuer",
+        "scope"
+      ],
+      "properties": {
+        "title": {
+          "$ref": "#/$defs/text"
+        },
+        "issuer": {
+          "$ref": "#/$defs/text"
+        },
+        "scope": {
+          "description": "What it covers, in the issuer's own words.",
+          "$ref": "#/$defs/text"
+        },
+        "standard": {
+          "$ref": "#/$defs/text"
+        },
+        "validFrom": {
+          "$ref": "#/$defs/timestamp"
+        },
+        "validUntil": {
+          "$ref": "#/$defs/timestamp"
+        },
+        "url": {
+          "$ref": "#/$defs/url"
+        }
+      }
+    }
+  }
+}

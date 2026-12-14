@@ -1,0 +1,79 @@
+{
+  "iapIndex": "0.1-draft",
+  "publisher": {
+    "name": "Example Checker Team",
+    "url": "https://checker.example.org"
+  },
+  "contact": "https://checker.example.org/contact",
+  "updatedAt": "2026-11-21T09:00:00Z",
+  "keys": [
+    {
+      "keyid": "d1884bb75bc382567a06461b7f1aa16c81fb514181a3fb12aa78281f7641e08c",
+      "alg": "ed25519",
+      "publicKey": "DUo2SVY+KM7KgYaEoS+AUiQvzTRQutl2LpCIKDdMAds=",
+      "notBefore": "2026-11-01T00:00:00Z"
+    },
+    {
+      "keyid": "c54e322059e9ea6ad2cf84d27f83cd55e48c7e0eebec1e900755bb1c89dae73e",
+      "alg": "ed25519",
+      "publicKey": "yLLEzCyMdjz0zNYRgVc0I0CvscQxLovCQGIdGXWcodQ=",
+      "notBefore": "2026-11-01T00:00:00Z",
+      "notAfter": "2027-11-01T00:00:00Z"
+    }
+  ],
+  "catalogues": [
+    {
+      "ruleSet": {
+        "id": "example-rules",
+        "version": "2026.11"
+      },
+      "url": "../../examples/catalogue/example-rules-2026.11.json",
+      "sha256": "dcbe4af4d96265c59f0cbb9b8d57971ff7a19fc7229e58e65d98e82b5d6fdc85"
+    }
+  ],
+  "records": [
+    {
+      "recordId": "urn:uuid:9a4e7c20-3b1d-4f58-8a6c-2e5d0b9f1c34",
+      "subject": {
+        "ref": {
+          "scheme": "url",
+          "value": "https://inventory.example.com/mcp"
+        },
+        "form": "mcp"
+      },
+      "finishedAt": "2026-11-22T08:00:21Z",
+      "status": "current",
+      "validUntil": "2027-02-18T08:00:21Z",
+      "envelope": {
+        "url": "../../conformance/dsse/valid-single.iap.dsse.json",
+        "sha256": "76dfc921e1a4787f91e4afcfc9cc91e7ece10e9a0ed62510b1442c22f4420e7e"
+      },
+      "responses": [
+        {
+          "responseId": "urn:uuid:c1d2e3f4-a5b6-4c7d-8e9f-0a1b2c3d4e5f",
+          "from": "publisher",
+          "kind": "dispute",
+          "url": "../../conformance/response/valid-dispute.json",
+          "sha256": "cae570c3871039147d5ac3d0541afa374db53139f28231351f6a9b7a302ca082"
+        }
+      ]
+    },
+    {
+      "recordId": "urn:uuid:5b0c2a1e-6d7f-4c3a-9e2b-1f0a8d4c7b61",
+      "subject": {
+        "ref": {
+          "scheme": "url",
+          "value": "https://inventory.example.com/mcp"
+        },
+        "form": "mcp"
+      },
+      "finishedAt": "2026-11-20T08:00:21Z",
+      "status": "superseded",
+      "record": {
+        "url": "../../examples/valid/mcp-minimal.json",
+        "sha256": "81d26af67072fffd54fd8949e0c673fd16dd1effa25eeef950380ec704cf169f"
+      },
+      "supersededBy": "urn:uuid:9a4e7c20-3b1d-4f58-8a6c-2e5d0b9f1c34"
+    }
+  ]
+}

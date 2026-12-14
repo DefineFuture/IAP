@@ -1,0 +1,34 @@
+{
+  "iapIndex": "0.1-draft",
+  "publisher": {
+    "name": "Example Checker Team",
+    "url": "https://checker.example.org"
+  },
+  "contact": "https://checker.example.org/contact",
+  "updatedAt": "2026-11-21T09:00:00Z",
+  "keys": [
+    {
+      "keyid": "d1884bb75bc382567a06461b7f1aa16c81fb514181a3fb12aa78281f7641e08c",
+      "alg": "ed25519",
+      "publicKey": "DUo2SVY+KM7KgYaEoS+AUiQvzTRQutl2LpCIKDdMAds=",
+      "notBefore": "2026-11-01T00:00:00Z"
+    },
+    {
+      "keyid": "c54e322059e9ea6ad2cf84d27f83cd55e48c7e0eebec1e900755bb1c89dae73e",
+      "alg": "ed25519",
+      "publicKey": "yLLEzCyMdjz0zNYRgVc0I0CvscQxLovCQGIdGXWcodQ=",
+      "notBefore": "2026-11-01T00:00:00Z",
+      "notAfter": "2027-11-01T00:00:00Z"
+    }
+  ],
+  "catalogues": [
+    {
+      "ruleSet": {
+        "id": "example-rules",
+        "version": "2026.11"
+      },
+      "url": "../../examples/catalogue/example-rules-2026.11.json",
+      "sha256": "dcbe4af4d96265c59f0cbb9b8d57971ff7a19fc7229e58e65d98e82b5d6fdc85"
+    }
+  ]
+}

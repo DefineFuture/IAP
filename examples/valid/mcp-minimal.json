@@ -1,0 +1,88 @@
+{
+  "iapVersion": "0.1-draft",
+  "recordId": "urn:uuid:5b0c2a1e-6d7f-4c3a-9e2b-1f0a8d4c7b61",
+  "subject": {
+    "ref": {
+      "scheme": "url",
+      "value": "https://inventory.example.com/mcp"
+    },
+    "form": "mcp",
+    "name": "Example Inventory Service",
+    "version": {
+      "value": "2.3.1"
+    },
+    "definitions": [
+      {
+        "kind": "mcp-tool",
+        "name": "query_inventory",
+        "digest": {
+          "alg": "sha-256",
+          "value": "b000d7c7abfeaee52b50edb1510adf1be3db784fd80ad287d43700a798466c28",
+          "canonicalization": "RFC8785"
+        }
+      },
+      {
+        "kind": "mcp-tool",
+        "name": "adjust_inventory",
+        "digest": {
+          "alg": "sha-256",
+          "value": "37a6805f9d13fae1b0079116a0200a22da0ac00c4e6c4dcb6a4e53c8ba440e4c",
+          "canonicalization": "RFC8785"
+        }
+      }
+    ]
+  },
+  "checker": {
+    "name": "Example Checker Team",
+    "tool": {
+      "name": "example-ia-checker",
+      "version": "0.3.0"
+    },
+    "ruleSet": {
+      "id": "example-rules",
+      "version": "2026.11"
+    }
+  },
+  "scope": {
+    "covered": [
+      "Handshake and tool list",
+      "Tool names and input schemas"
+    ],
+    "notCovered": [
+      "No tool was called",
+      "Resources and prompts",
+      "Behaviour of adjust_inventory"
+    ],
+    "invokedCapabilities": false
+  },
+  "time": {
+    "startedAt": "2026-11-20T08:00:00Z",
+    "finishedAt": "2026-11-20T08:00:21Z"
+  },
+  "findings": [
+    {
+      "checkId": "TOOL-NAMES-UNIQUE",
+      "title": "Tool names are unique",
+      "source": "machine-checked",
+      "method": "deterministic",
+      "outcome": "pass",
+      "specRef": {
+        "title": "Model Context Protocol specification 2026-07-28",
+        "section": "server/tools",
+        "requirement": "must"
+      }
+    },
+    {
+      "checkId": "TOOL-SCHEMA-VALID",
+      "target": "query_inventory",
+      "source": "machine-checked",
+      "method": "deterministic",
+      "outcome": "pass",
+      "specRef": {
+        "title": "Model Context Protocol specification 2026-07-28",
+        "section": "server/tools",
+        "requirement": "must"
+      }
+    }
+  ]
+}

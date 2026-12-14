@@ -1,0 +1,10 @@
+{
+  "payloadType": "application/vnd.in-toto+json",
+  "payload": "bm90IGpzb24=",
+  "signatures": [
+    {
+      "keyid": "d1884bb75bc382567a06461b7f1aa16c81fb514181a3fb12aa78281f7641e08c",
+      "sig": "m0G4bSqNn9dM5IvTYMc9vnxJWIkEZVabDEpXJSIGmJzHZKCNo5HwNgc3uoR+yQmLb46T3jy44H1EaPADw9jBCQ=="
+    }
+  ]
+}

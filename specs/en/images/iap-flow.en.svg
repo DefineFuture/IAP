@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" width="1200" height="480" role="img" aria-label="From check to use">
+<title>From check to use</title>
+<defs><marker id="arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1D4ED8"/></marker><marker id="arr-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0F766E"/></marker><marker id="arr-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#15803D"/></marker><marker id="arr-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C2410C"/></marker><marker id="arr-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B45309"/></marker><marker id="arr-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6B7280"/></marker></defs>
+<rect width="1200" height="480" fill="#FFFFFF"/>
+<text x="40" y="40" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="22" fill="#1F2937" text-anchor="start" font-weight="bold">From check to use</text>
+<text x="40" y="66" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#4B5563" text-anchor="start" font-weight="normal">Who does each step. No call and no credential passes through any of them</text>
+<rect x="40" y="100" width="192" height="220" rx="12" fill="#FFFFFF" stroke="#6B7280" stroke-width="2"/>
+<path d="M41.5,144 V113 a11.5,11.5 0 0 1 11.5,-11.5 H219 a11.5,11.5 0 0 1 11.5,11.5 V144 z" fill="#F3F4F6"/>
+<text x="136.0" y="128.12" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#6B7280" text-anchor="middle" font-weight="bold">Publisher</text>
+<text x="136.0" y="173.5" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">Publishes an access</text>
+<text x="136.0" y="199.75" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#4B5563" text-anchor="middle" font-weight="normal">Writes its</text>
+<text x="136.0" y="220.0" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#4B5563" text-anchor="middle" font-weight="normal">definitions</text>
+<line x1="237" y1="210.0" x2="267" y2="210.0" stroke="#6B7280" stroke-width="2.0" marker-end="url(#arr-gray)"/>
+<rect x="272" y="100" width="192" height="220" rx="12" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="2"/>
+<path d="M273.5,144 V113 a11.5,11.5 0 0 1 11.5,-11.5 H451 a11.5,11.5 0 0 1 11.5,11.5 V144 z" fill="#DBEAFE"/>
+<text x="368.0" y="128.12" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#1D4ED8" text-anchor="middle" font-weight="bold">Checker</text>
+<text x="368.0" y="173.5" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">Reads definitions,</text>
+<text x="368.0" y="193.75" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">computes digests</text>
+<text x="368.0" y="220.0" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">Checks, issues a</text>
+<text x="368.0" y="240.25" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">record</text>
+<text x="368.0" y="266.5" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#4B5563" text-anchor="middle" font-weight="normal">Signs</text>
+<line x1="469" y1="210.0" x2="499" y2="210.0" stroke="#6B7280" stroke-width="2.0" marker-end="url(#arr-gray)"/>
+<rect x="504" y="100" width="192" height="220" rx="12" fill="#FFFFFF" stroke="#B45309" stroke-width="2"/>
+<path d="M505.5,144 V113 a11.5,11.5 0 0 1 11.5,-11.5 H683 a11.5,11.5 0 0 1 11.5,11.5 V144 z" fill="#FEF3C7"/>
+<text x="600.0" y="128.12" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#B45309" text-anchor="middle" font-weight="bold">Index publisher</text>
+<text x="600.0" y="173.5" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">Lists records, keys</text>
+<text x="600.0" y="193.75" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">and catalogues in an</text>
+<text x="600.0" y="214.0" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">index</text>
+<text x="600.0" y="240.25" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#4B5563" text-anchor="middle" font-weight="normal">Usually the checker</text>
+<line x1="701" y1="210.0" x2="731" y2="210.0" stroke="#6B7280" stroke-width="2.0" marker-end="url(#arr-gray)"/>
+<rect x="736" y="100" width="192" height="220" rx="12" fill="#FFFFFF" stroke="#0F766E" stroke-width="2"/>
+<path d="M737.5,144 V113 a11.5,11.5 0 0 1 11.5,-11.5 H915 a11.5,11.5 0 0 1 11.5,11.5 V144 z" fill="#CCFBF1"/>
+<text x="832.0" y="128.12" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#0F766E" text-anchor="middle" font-weight="bold">Consumer</text>
+<text x="832.0" y="173.5" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">Finds, validates,</text>
+<text x="832.0" y="193.75" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">verifies</text>
+<text x="832.0" y="220.0" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">Recomputes digests</text>
+<text x="832.0" y="240.25" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">and compares</text>
+<text x="832.0" y="266.5" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">Evaluates its own</text>
+<text x="832.0" y="286.75" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">requirements</text>
+<line x1="933" y1="210.0" x2="963" y2="210.0" stroke="#6B7280" stroke-width="2.0" marker-end="url(#arr-gray)"/>
+<rect x="968" y="100" width="192" height="220" rx="12" fill="#FFFFFF" stroke="#C2410C" stroke-width="3"/>
+<path d="M969.5,144 V113 a11.5,11.5 0 0 1 11.5,-11.5 H1147 a11.5,11.5 0 0 1 11.5,11.5 V144 z" fill="#FFEDD5"/>
+<text x="1064.0" y="128.12" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#C2410C" text-anchor="middle" font-weight="bold">Person</text>
+<text x="1064.0" y="173.5" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">Sees the result and</text>
+<text x="1064.0" y="193.75" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="normal">what was not checked</text>
+<text x="1064.0" y="220.0" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#1F2937" text-anchor="middle" font-weight="bold">Decides</text>
+<path d="M136.0,326 V372 H368.0 V330" fill="none" stroke="#6B7280" stroke-width="2.0" stroke-dasharray="6 5" marker-end="url(#arr-gray)"/>
+<text x="252.0" y="394" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#4B5563" text-anchor="middle" font-weight="normal">Response: dispute, fixed, context — kept with the record</text>
+<text x="600.0" y="442" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei','Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#9CA3AF" text-anchor="middle" font-weight="normal">Evidence serves the judgement of people and AI; it does not replace it. Finding evidence is not permission.</text>
+</svg>

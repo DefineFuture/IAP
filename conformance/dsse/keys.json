@@ -1,0 +1,61 @@
+{
+  "note": "Test keys. The seeds are public, so these keys protect nothing: never accept them outside this suite. A verifier under test accepts exactly the keys in 'accepted'. Seeds let a signer under test reproduce the signatures: Ed25519 is deterministic.",
+  "accepted": [
+    {
+      "keyid": "d1884bb75bc382567a06461b7f1aa16c81fb514181a3fb12aa78281f7641e08c",
+      "alg": "ed25519",
+      "publicKey": "DUo2SVY+KM7KgYaEoS+AUiQvzTRQutl2LpCIKDdMAds=",
+      "notBefore": "2026-11-01T00:00:00Z"
+    },
+    {
+      "keyid": "c54e322059e9ea6ad2cf84d27f83cd55e48c7e0eebec1e900755bb1c89dae73e",
+      "alg": "ed25519",
+      "publicKey": "yLLEzCyMdjz0zNYRgVc0I0CvscQxLovCQGIdGXWcodQ=",
+      "notBefore": "2026-11-01T00:00:00Z",
+      "notAfter": "2027-11-01T00:00:00Z"
+    },
+    {
+      "keyid": "cbc8aa5f03d8ba71af7f5c0bf95f2a13f2ac57142ead36467742c64be0578974",
+      "alg": "ed25519",
+      "publicKey": "9KlYkJCkogjvM3028hnpe0b4Hw8uwu8pkkzN/fmiC5k=",
+      "notBefore": "2026-12-01T00:00:00Z"
+    },
+    {
+      "keyid": "c0f089438faa77192e56601ea56458c1f91d20defac774602cbc090d6afa142a",
+      "alg": "ed25519",
+      "publicKey": "2kj24mFLFJBaanRNFX+qfF3MbjMvY7a2CT5ndfHl87Q=",
+      "notBefore": "2026-11-01T00:00:00Z",
+      "revoked": {
+        "at": "2026-11-21T00:00:00Z",
+        "reason": "Test vector: the key is revoked."
+      }
+    }
+  ],
+  "testSeeds": {
+    "A": {
+      "seedHex": "b6bb7d72dbe93371a58124d0923edd97322be953ccb29f860ae1eaeffb9df8ce",
+      "keyid": "d1884bb75bc382567a06461b7f1aa16c81fb514181a3fb12aa78281f7641e08c",
+      "accepted": true
+    },
+    "B": {
+      "seedHex": "6dbe5bb729245e80c726b2120258e8642e282511b11378267cc45a9ad5abb938",
+      "keyid": "c54e322059e9ea6ad2cf84d27f83cd55e48c7e0eebec1e900755bb1c89dae73e",
+      "accepted": true
+    },
+    "C": {
+      "seedHex": "8fc90db1cbc785612f754ab027cdc440e947290b6e2b53e7f8ac2063cd27dacf",
+      "keyid": "c04df1ea02f52b846f4f5dbc83656f70f509430760cbae28c22b0c68593d57f1",
+      "accepted": false
+    },
+    "D": {
+      "seedHex": "504b1805c037f0ac25368c2231751dbd13b275bb9bb9522befb90fbdb6b13dd2",
+      "keyid": "cbc8aa5f03d8ba71af7f5c0bf95f2a13f2ac57142ead36467742c64be0578974",
+      "accepted": true
+    },
+    "E": {
+      "seedHex": "b5b44f7a1a7c0de9326fd761d50aaa0cbed439424ae5523ba30bb2d28698f2a0",
+      "keyid": "c0f089438faa77192e56601ea56458c1f91d20defac774602cbc090d6afa142a",
+      "accepted": true
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://capalens.com/iap/schema/key/0.1-draft",
+  "title": "IAP public key object (IAP-2 section 5.3, draft 0.1)",
+  "description": "A public key with its period of use. Draft: not a standard.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["keyid", "alg", "publicKey", "notBefore"],
+  "properties": {
+    "keyid": {"description": "Lowercase hex SHA-256 of the 32-byte public key.", "type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "alg": {"const": "ed25519"},
+    "publicKey": {"description": "Base64 of the 32-byte public key.", "type": "string", "pattern": "^[A-Za-z0-9+/]{43}=$"},
+    "notBefore": {"$ref": "#/$defs/timestamp"},
+    "notAfter": {"$ref": "#/$defs/timestamp"},
+    "revoked": {
+      "type": "object", "additionalProperties": false, "required": ["at", "reason"],
+      "properties": {"at": {"$ref": "#/$defs/timestamp"}, "reason": {"type": "string", "minLength": 1, "maxLength": 2000}}
+    }
+  },
+  "$defs": {
+    "timestamp": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"}
+  }
+}

@@ -1,0 +1,2 @@
+# Digests in the conformance manifest are over file bytes: keep line endings fixed.
+* text=auto eol=lf

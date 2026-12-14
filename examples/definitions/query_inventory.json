@@ -1,0 +1,21 @@
+{
+  "name": "query_inventory",
+  "description": "Return the stock level of one item in one warehouse.",
+  "inputSchema": {
+    "type": "object",
+    "required": [
+      "sku"
+    ],
+    "properties": {
+      "sku": {
+        "type": "string"
+      },
+      "warehouse": {
+        "type": "string"
+      }
+    }
+  },
+  "annotations": {
+    "readOnlyHint": true
+  }
+}

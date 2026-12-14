@@ -1,0 +1,71 @@
+{
+  "note": "input is JSON text; canonical is the RFC 8785 form as a string; sha256 is over its UTF-8 bytes. An implementation must refuse every reject vector instead of producing a digest.",
+  "accept": [
+    {
+      "id": "rfc8785-example",
+      "note": "The example of RFC 8785 section 3.2.3",
+      "input": "{\"numbers\":[333333333.33333329,1E30,4.50,2e-3,0.000000000000000000000000001],\"string\":\"\\u20ac$\\u000F\\u000aA'\\u0042\\u0022\\u005c\\\\\\\"\\/\",\"literals\":[null,true,false]}",
+      "canonical": "{\"literals\":[null,true,false],\"numbers\":[333333333.3333333,1e+30,4.5,0.002,1e-27],\"string\":\"€$\\u000f\\nA'B\\\"\\\\\\\\\\\"/\"}",
+      "sha256": "2d5e01a318d0f0879ab568c4be289c8b1f64ef8921a53c6277d5e069978baacb"
+    },
+    {
+      "id": "rfc8785-key-order",
+      "note": "Member names sort by UTF-16 code units (RFC 8785 section 3.2.3)",
+      "input": "{\"\\u20ac\":\"Euro Sign\",\"\\r\":\"Carriage Return\",\"\\ufb33\":\"Hebrew Letter Dalet With Dagesh\",\"1\":\"One\",\"\\ud83d\\ude00\":\"Emoji: Grinning Face\",\"\\u0080\":\"Control\",\"\\u00f6\":\"Latin Small Letter O With Diaeresis\"}",
+      "canonical": "{\"\\r\":\"Carriage Return\",\"1\":\"One\",\"\":\"Control\",\"ö\":\"Latin Small Letter O With Diaeresis\",\"€\":\"Euro Sign\",\"😀\":\"Emoji: Grinning Face\",\"דּ\":\"Hebrew Letter Dalet With Dagesh\"}",
+      "sha256": "5e321556d22018a9656991a9e94f77ec175fa193e52a2429d312f8419ec8b08c"
+    },
+    {
+      "id": "numbers",
+      "note": "Number forms follow ECMAScript: exponents, integers written as floats, negative zero",
+      "input": "[1e21,1E-7,1.2345678901234568e20,1152921504606846976,0.000001,5e-324,1.7976931348623157e308,-0,100.0,1.5,9007199254740992,0.1,1e-6,1.0E+2,-1.50,333333333.33333329,4.50e0,0.000001234,1234567.0e3]",
+      "canonical": "[1e+21,1e-7,123456789012345680000,1152921504606847000,0.000001,5e-324,1.7976931348623157e+308,0,100,1.5,9007199254740992,0.1,0.000001,100,-1.5,333333333.3333333,4.5,0.000001234,1234567000]",
+      "sha256": "eca33810862b513550f2b8a6b99d162f82d76c062ffa5c8c4edaac2cf14e6ab7"
+    },
+    {
+      "id": "whitespace",
+      "note": "Insignificant whitespace disappears",
+      "input": "{ \"b\" : [ 1 , 2 ] ,\n\t\"a\" : { } , \"c\":[ ] }",
+      "canonical": "{\"a\":{},\"b\":[1,2],\"c\":[]}",
+      "sha256": "f324623eca6db15d068a7a05615835dcd98440bc341b962d6247d67b985cdf1d"
+    },
+    {
+      "id": "escapes",
+      "note": "Only the escapes RFC 8785 lists; DEL, U+2028 and non-BMP characters stay literal",
+      "input": "{\"s\":\"\\u0000\\u001f\\b\\f\\n\\r\\t\\\"\\\\\\/\\u007f\\u2028\\ud83d\\ude00\\u00e9\"}",
+      "canonical": "{\"s\":\"\\u0000\\u001f\\b\\f\\n\\r\\t\\\"\\\\/ 😀é\"}",
+      "sha256": "0b27b1edc59bc9df7048353cbbb2fa54f732081b4bc889061e54473595e57f6a"
+    },
+    {
+      "id": "nested-order",
+      "note": "Sorting applies at every depth; array order is kept",
+      "input": "{\"z\":[{\"b\":1,\"a\":2},{\"d\":[3,2,1],\"c\":null}],\"a\":{\"z\":true,\"y\":false}}",
+      "canonical": "{\"a\":{\"y\":false,\"z\":true},\"z\":[{\"a\":2,\"b\":1},{\"c\":null,\"d\":[3,2,1]}]}",
+      "sha256": "f1b2d9f161523faaf3575ee0aed1b277f4338ff973646b1c017eb0572e6fce62"
+    },
+    {
+      "id": "tool-definition",
+      "note": "A tool definition with non-ASCII text, as an MCP server might return it",
+      "input": "{\"name\":\"query_stock\",\"description\":\"查询某个仓库里一件商品的库存 — niveau de stock\",\"inputSchema\":{\"type\":\"object\",\"required\":[\"sku\"],\"properties\":{\"sku\":{\"type\":\"string\",\"maxLength\":64},\"minimum\":{\"type\":\"number\",\"default\":0.0}}},\"annotations\":{\"readOnlyHint\":true}}",
+      "canonical": "{\"annotations\":{\"readOnlyHint\":true},\"description\":\"查询某个仓库里一件商品的库存 — niveau de stock\",\"inputSchema\":{\"properties\":{\"minimum\":{\"default\":0,\"type\":\"number\"},\"sku\":{\"maxLength\":64,\"type\":\"string\"}},\"required\":[\"sku\"],\"type\":\"object\"},\"name\":\"query_stock\"}",
+      "sha256": "5591c820122620c62ba77fa424688f0bb31a27020dbefce5244cf322942131ab"
+    }
+  ],
+  "reject": [
+    {
+      "id": "integer-not-exact",
+      "note": "2^53 + 1 is not exactly a double; rounding it would hide a change",
+      "input": "{\"limit\":9007199254740993}"
+    },
+    {
+      "id": "integer-overflow",
+      "note": "An integer too large for any double",
+      "input": "{\"limit\":10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000}"
+    },
+    {
+      "id": "lone-surrogate",
+      "note": "A lone surrogate is not a Unicode scalar value",
+      "input": "{\"s\":\"\\ud800\"}"
+    }
+  ]
+}

@@ -1,0 +1,1199 @@
+{
+  "suite": "IAP-4 conformance vectors",
+  "version": "0.1-draft",
+  "suiteDigest": "5b704f3894721eb101fc5a8e97ed7d42e9e9d554377e61ed3b5410916c1a0be4",
+  "suiteDigestNote": "SHA-256 over the RFC 8785 form of 'files'. Quote it when saying which vectors were passed.",
+  "files": [
+    [
+      "conformance/catalogue/invalid-duplicate-id.json",
+      "23c165335d05e6cb49c94a6577cd6f760e9e19a58d1934d841009fb8388a9782"
+    ],
+    [
+      "conformance/catalogue/invalid-heuristic-may-fail.json",
+      "0e770cf88fc8ff8d4295575ff584a06132e5a8ffdc3008cfebf32e6c7ebea541"
+    ],
+    [
+      "conformance/catalogue/invalid-model-may-fail.json",
+      "4e2a89920f11a46a4907a648fcd519a67e11397b68eafa02310e38ac64a1148c"
+    ],
+    [
+      "conformance/catalogue/invalid-replaced-by-nothing.json",
+      "5d99f26abd79f3218522cd143550c81c1a9bfe89b63deedf4ba1d9defdc344b0"
+    ],
+    [
+      "conformance/catalogue/invalid-same-as-itself.json",
+      "2ae4383206f43703cea6448dd6faca6749800e22a0a05de1e0132aadff073aec"
+    ],
+    [
+      "conformance/catalogue/invalid-severity.json",
+      "ad34b5bace5d3a19cea4d3bff1279c72a2706ebc12a82428e0f6d4e32320756b"
+    ],
+    [
+      "conformance/catalogue/invalid-unknown-form.json",
+      "7fff605658d52540c0fc0b657104601ace836c7ae5f78a9bdb2145683bf58588"
+    ],
+    [
+      "conformance/catalogue/use-impossible-outcome.json",
+      "6909e94d33eb91c54f8733e125d0e6952bab628e08c1a354c1c35ac66bf695af"
+    ],
+    [
+      "conformance/catalogue/use-other-method.json",
+      "7b8a3108ba7f6590713b281bd27009f6b593498683551ae7de5ecd26fafdb57b"
+    ],
+    [
+      "conformance/catalogue/use-other-version.json",
+      "500405d1ce42141dfa66ecba7c719885867acd60313cec1e4706a18493efb2b1"
+    ],
+    [
+      "conformance/catalogue/use-unknown-check.json",
+      "a6307e0fb6841f652d3c8801b52df2555f55b042ddbc746edf529eca681f228a"
+    ],
+    [
+      "conformance/catalogue/use-wrong-form.json",
+      "c0cb79ba08bd34ec38fd0a68cb1fcb17b950ac3cede27769c045d3d5aca0858b"
+    ],
+    [
+      "conformance/dsse/invalid-key-expired.json",
+      "523be6a828b22df9d3fd7d98a8cb2ef7a4237141112cc39bbdc070ee375bd1e9"
+    ],
+    [
+      "conformance/dsse/invalid-key-not-yet-in-use.json",
+      "152aa0e59cda70ed0cc6f5504166eb81c310553aab2cd4726d73d7f90bccedf2"
+    ],
+    [
+      "conformance/dsse/invalid-key-revoked.json",
+      "e6000bd0c76c9cb3554adf4a8d85f65f5203f4d1646b74375505c5d2b087f5b6"
+    ],
+    [
+      "conformance/dsse/invalid-keyid-of-another-key.json",
+      "f2b082db9af4045e4350a4d7481297fd331c336b3ff697f5233883f2185952c0"
+    ],
+    [
+      "conformance/dsse/invalid-no-signature.json",
+      "b8a0b4d1009b8340345ebff54366269fc10404b4de9f63e1d20326b0ec2ccccf"
+    ],
+    [
+      "conformance/dsse/invalid-payload-changed.json",
+      "8fb0d9e25f2ed2320b35f31f808bd8413fdc6576655f67d259e6227fc18a07c4"
+    ],
+    [
+      "conformance/dsse/invalid-payload-not-base64.json",
+      "8c318adfb99c9689b903da1c8ab04065db3419e37887ba970162829b4f2b1389"
+    ],
+    [
+      "conformance/dsse/invalid-payload-not-json.json",
+      "760099b4a10bda4e17e912338f498799fbd5917c70149cc3168b09e41639bc0b"
+    ],
+    [
+      "conformance/dsse/invalid-payload-type.json",
+      "4a8c9cb3f644ba80f8a10cead1b33210f22cf3d8f295d2349903aabdc4bfe02c"
+    ],
+    [
+      "conformance/dsse/invalid-predicate-type.json",
+      "5c0511efe3928f9c69441f628d630760e27401976e646ce76378652cddd30a54"
+    ],
+    [
+      "conformance/dsse/invalid-record-with-score.json",
+      "6bef3f0b1009f39245b057e3cc3089764b915348a6ea3a722aab66c38d50f4ec"
+    ],
+    [
+      "conformance/dsse/invalid-subject-digest.json",
+      "36872149eca449682255738e4fcd06fbf06f95f8db49bd2e15e397a28b3f5610"
+    ],
+    [
+      "conformance/dsse/invalid-subject-extra.json",
+      "d0dcb95f6085d6a74d29818d32ac49cac93ab56c5e8b97853a3e6aa973848fdb"
+    ],
+    [
+      "conformance/dsse/invalid-unknown-signer.json",
+      "e7ea4d93c04f192a19f8053939de3630b938f7fc8f82006a6c7b2597ff369464"
+    ],
+    [
+      "conformance/dsse/keys.json",
+      "233ae282995e7524d08b34d09d03aff807f999e29c8b4f0e80def5c818520ea4"
+    ],
+    [
+      "conformance/dsse/valid-no-definitions.iap.dsse.json",
+      "1d287f07d36e9ae10daf0d8fcf331cb20f694e93c9cba4c4206c8678eb46176c"
+    ],
+    [
+      "conformance/dsse/valid-one-revoked-signer.iap.dsse.json",
+      "1c139838ef41695f3bc60f28a78745b4984b0a6fc3cd384c0613dc3caf3f8a88"
+    ],
+    [
+      "conformance/dsse/valid-one-unknown-signer.iap.dsse.json",
+      "7d11f897f8dcb09c379411241f7b35bbcd4c900c1522369ded66f0c4661dc3e7"
+    ],
+    [
+      "conformance/dsse/valid-single.iap.dsse.json",
+      "76dfc921e1a4787f91e4afcfc9cc91e7ece10e9a0ed62510b1442c22f4420e7e"
+    ],
+    [
+      "conformance/dsse/valid-two-signatures.iap.dsse.json",
+      "cab93a8dbea0201e36b932aad76a9de413b2dfcb9388d651a219021a08df27ba"
+    ],
+    [
+      "conformance/evaluate/current.json",
+      "6f3e9560e3ca85108bbfa07f72103e25409f88bd2e4229eb44e3c6b577c3103e"
+    ],
+    [
+      "conformance/evaluate/expired-by-checker.json",
+      "b9c4b94dd8aa9ebc876a1fb8bd5d4eb5122deaf0cd59cb61a59639223058139d"
+    ],
+    [
+      "conformance/evaluate/expired-by-consumer.json",
+      "d31dc2b95db1a284ad00fdb6da61f61cc4edb217d3ac291e7101a4eb29536514"
+    ],
+    [
+      "conformance/evaluate/invalid-record.json",
+      "dac6e579d287e6e8e7f2f217b361d6e11a86d6716fedba9ae5e18d4aa7c7653b"
+    ],
+    [
+      "conformance/evaluate/other-rule-set.json",
+      "333dc69d93ce1f109eb3b70d6be9aef2e9dbfe725e448f9345a69f4d98693c7d"
+    ],
+    [
+      "conformance/evaluate/stale-definition-added.json",
+      "83effe834afed2217b3cc965487cb449cc64e79e22511b419f0f1053ab3570d5"
+    ],
+    [
+      "conformance/evaluate/stale-definition-changed.json",
+      "6b7c7989dab538d0d35717c712ac9e4f52ea0dca42edec222b8e86a483cbf563"
+    ],
+    [
+      "conformance/evaluate/stale-definition-removed.json",
+      "32fed7bee7ccf6246baa1be53e193259b0fdc2b4dca825c7c0ef5f0c0e039204"
+    ],
+    [
+      "conformance/evaluate/superseded.json",
+      "f0d282082875c30f04eab6ff9f05a426f1384deb166e0cbeae04d8f459c11174"
+    ],
+    [
+      "conformance/evaluate/unbound.json",
+      "056708c1e96ae45a806d0e169623dd3e79cf255e65dc1eee790329659b847e98"
+    ],
+    [
+      "conformance/evaluate/unverified.json",
+      "76ba865e38c22912a7994d5843d88640b9dc57df56ccfd1fb12782c8d31b7ff9"
+    ],
+    [
+      "conformance/evaluate/verified.json",
+      "8ced10b537f8de73567272f51cd1086a63a8beeef840f5a7ab9c88e74ac54b53"
+    ],
+    [
+      "conformance/evaluate/withdrawn.json",
+      "81289fb9757613b666a568a97a6581dcd99337c12cf8a4d6e1ad4b203021e80d"
+    ],
+    [
+      "conformance/index/invalid-catalogue-digest.json",
+      "62ebc9dc7e89f55c9e97e92c342f4dc4b93b8ef05732f64d9380ae144331ed2d"
+    ],
+    [
+      "conformance/index/invalid-copied-subject.json",
+      "d8e434f087f2700b7f747ea402585a5a3534f13f59bd552da51af2b0b0a42d59"
+    ],
+    [
+      "conformance/index/invalid-copied-time.json",
+      "b669525dd9ec9e4249db4ff6f2c825ffc6ad5d0c2bb04249017ee7351d154c24"
+    ],
+    [
+      "conformance/index/invalid-empty.json",
+      "6ab5d8df457de92514a92615826f56afa856010402fa8d71e3a696873da6ad30"
+    ],
+    [
+      "conformance/index/invalid-file-scheme.json",
+      "b39ddfed9fa6c9951c0f52beaf27d220e6b4d0ab2c7cb8665db2c1d836a15fb4"
+    ],
+    [
+      "conformance/index/invalid-no-file.json",
+      "45a6e8104b2d0eb53151605010b616cce106c2f06f8ab8e2a362b8b43a83eb74"
+    ],
+    [
+      "conformance/index/invalid-pointer-http.json",
+      "41a730e38df750bceab1e05ab593aa90db7c0a2377ad7d32bd420d87b4055fa9"
+    ],
+    [
+      "conformance/index/invalid-ranked-entry.json",
+      "f069d441ee9ae7fdf6c44d79549328e7542200aed8a40f362b4d85be56a6e4a2"
+    ],
+    [
+      "conformance/index/invalid-response-digest.json",
+      "1064bd54e53fb685f0b093c6dc2c9ba69e5d8b6011fa44d66d80c38cca7b466d"
+    ],
+    [
+      "conformance/index/invalid-response-edited.json",
+      "72ee1ec4d2b52a7f5400da82dbec6bae7b7ba2ee9e6cf48d3658eb7005d3d560"
+    ],
+    [
+      "conformance/index/invalid-sha256-mismatch.json",
+      "0698016178cf49b7ce6317774a9371026041f9aae7f5b49e257afa115ae07c74"
+    ],
+    [
+      "conformance/index/invalid-status.json",
+      "17b761b5079165b05eadc5968080c7c5125f0de1686a3d4328e022a85338803b"
+    ],
+    [
+      "conformance/index/invalid-summary.json",
+      "81c1c5683e31aa82080fcce4d76caf746c197d3fae8085656ccf48d07b15ae05"
+    ],
+    [
+      "conformance/index/invalid-superseded-by-nothing.json",
+      "3b7f98c6d332f78931e00a2515a2cbaeff32301f6cb47616a57fc1aa5c13da38"
+    ],
+    [
+      "conformance/index/valid-checker.json",
+      "a024a221048b8955e1171ee981a006cf91780a2af33477f403db57dc1279f5ba"
+    ],
+    [
+      "conformance/index/valid-pointer.json",
+      "9dab386eb9af2a7e4be9a0cc5ecca74256a96284aefd0e395840fd4f608ecf31"
+    ],
+    [
+      "conformance/jcs/vectors.json",
+      "b1edbdac4724ceb45bc77cb3b612baf6f14a049a270a6d9d1a44b5023e137eab"
+    ],
+    [
+      "conformance/response/invalid-anonymous.json",
+      "e80b47c264eb04dc670bb28e4dbade5d91617603cfa9b3caa21e9df4b85fd3c4"
+    ],
+    [
+      "conformance/response/invalid-dispute-of-nothing.json",
+      "dd7d199fb9e95b2542cd46a97a8d7566531ff75cb0092fcee33b048d9b04303c"
+    ],
+    [
+      "conformance/response/invalid-fixed-in-on-context.json",
+      "1957fb465f909b44f7d6568259a1261dc231a57b781c489b0629bba4aac648a2"
+    ],
+    [
+      "conformance/response/invalid-fixed-without-version.json",
+      "ee86105e0f2b5cf6a737fbc09f4fcab05cc6179b0592a93c8a886ac8afccc039"
+    ],
+    [
+      "conformance/response/invalid-verdict.json",
+      "31ce7ed4782595e6d24e50a35289515c93674cf4586f7148a3f26ff9ac31b569"
+    ],
+    [
+      "conformance/response/valid-dispute.json",
+      "cae570c3871039147d5ac3d0541afa374db53139f28231351f6a9b7a302ca082"
+    ],
+    [
+      "conformance/response/valid-fixed.json",
+      "4a1d8cf3c10d336baa7936a299eb7105c22e52db392bbb9c90c07cb2552661ef"
+    ],
+    [
+      "examples/catalogue/example-rules-2026.11.json",
+      "dcbe4af4d96265c59f0cbb9b8d57971ff7a19fc7229e58e65d98e82b5d6fdc85"
+    ],
+    [
+      "examples/definitions/adjust_inventory.json",
+      "2c9b04705bd8135c37470c872ba9873e96eaacf20c79a8998f058d3b67da5727"
+    ],
+    [
+      "examples/definitions/query_inventory.json",
+      "0e3048b4e461c147e26015cf575bbde729e8acfcfbccf9cbed10d35d8aa8018b"
+    ],
+    [
+      "examples/definitions/release-notes.json",
+      "7f0a4d3d2512d9544dd2f7a6317337922134701806fcf1a4ec024ef880e2c0f6"
+    ],
+    [
+      "examples/invalid/attestation-with-rating.json",
+      "b36f81a7b5652636dbfea4650a5903a0b496da578a6e1714f13fc2acc5507539"
+    ],
+    [
+      "examples/invalid/bad-digest.json",
+      "e8d16ab657da22dbc3c365aa749cf70a8db182d94f299b93910cbad2e2e31fb6"
+    ],
+    [
+      "examples/invalid/basis-points-nowhere.json",
+      "d24a4cbbea9c344a06963196024380f8a9d41e76dd5fd51414c4262a3d64efa0"
+    ],
+    [
+      "examples/invalid/declaration-about-nothing.json",
+      "478e2755d8d39bb8d17dd2264147dcbc92fe45157a18e4084412531bc5a55ad4"
+    ],
+    [
+      "examples/invalid/declaration-as-observation.json",
+      "9e24f0be7bcfd3181c55587fab89ef21926550fd51c27e4f9773854862067e98"
+    ],
+    [
+      "examples/invalid/disclosure-without-reason.json",
+      "6ac4cddf5eeb14ad15f32f65c74993df9d6563972b7e916c7f008fe8b102dae9"
+    ],
+    [
+      "examples/invalid/duplicate-definition-name.json",
+      "8b12bb5cb91fffc9ca550b67c40b8cbf266a8b75df0f77aefe199d0cf6fb3ed4"
+    ],
+    [
+      "examples/invalid/duplicate-finding.json",
+      "cae0dd0dd884ffc1780504100d6fd10ba290373df0ee7c11874d1783ef931dc1"
+    ],
+    [
+      "examples/invalid/fail-without-evidence.json",
+      "2ea84f9094097362471973960ad29d673722e57fed7b29d0d6cbf331192550d7"
+    ],
+    [
+      "examples/invalid/finished-before-started.json",
+      "1a4c06eaeb77d6b0ef036bba8335c57d9c03f57de5bd793c12433ddf84bc61b3"
+    ],
+    [
+      "examples/invalid/heuristic-fail.json",
+      "cab1ec740cb17e5c18945c5aed22e16b0aef6184c6608d5b31733587f9b4beed"
+    ],
+    [
+      "examples/invalid/human-verified-anonymous.json",
+      "a42ce4a81214616e71edef93451816fbc02f502e4dd998e9b270b6e0abef7c3c"
+    ],
+    [
+      "examples/invalid/language-not-a-tag.json",
+      "e02e3da60d7a63599d54d6fb45349848009890e3be375dbba870eda01c18300f"
+    ],
+    [
+      "examples/invalid/manifest.json",
+      "34eed9fa491e3bbb3b0dcec17adf638f41358878eb2a7b52cd9cdf6fc70b09ba"
+    ],
+    [
+      "examples/invalid/met-on-unknown.json",
+      "19640e64ad573ffcc7f552b2f074cf855422f918fe8e261e78077dfcf2d0565c"
+    ],
+    [
+      "examples/invalid/met-without-basis.json",
+      "099f4dcc50e164098a56c371d073cd7fcbe5245a26a16c3e7f9ab59715316fe6"
+    ],
+    [
+      "examples/invalid/model-fail.json",
+      "4a0d872f562707328eb6fde4dd22e93362c7e25bd7e3f8db4800d8a9641b2274"
+    ],
+    [
+      "examples/invalid/no-definitions-no-reason.json",
+      "f3855c23c8d22d5a57da166a4fad657bb6d378cf552d82d573db209feb6f487d"
+    ],
+    [
+      "examples/invalid/not-covered-empty.json",
+      "9018155497582456b67d37ece765568449d8b50e37c607ce36ace8534fe282b1"
+    ],
+    [
+      "examples/invalid/relationship-as-praise.json",
+      "7c4b96d71795bf1cff6f78961721fa1087b813eb0d87cfb55c35759559b8c9e8"
+    ],
+    [
+      "examples/invalid/requirement-as-grade.json",
+      "512522bbd93b5da93076fc80ed810e37fed67b5ac902cc80aecef5b10aa45cd0"
+    ],
+    [
+      "examples/invalid/same-reviewer-twice.json",
+      "2ee151311e916c21322558c245f66a51f8656783834aed66ea972701eddaebf6"
+    ],
+    [
+      "examples/invalid/score-field.json",
+      "9b26b8e6cca81f253aa371f9f7714a49c7b6c4c1a2db2ccc91a6e7f821313c9d"
+    ],
+    [
+      "examples/invalid/self-declared-finding.json",
+      "3940c8dd2d305c4ddd09077d314f3999492040024b2da06c1b3de8d427e62866"
+    ],
+    [
+      "examples/invalid/supersedes-itself.json",
+      "818de8812e79603d22d631b27711aa03092ccf9d445001596d499ced60332af6"
+    ],
+    [
+      "examples/invalid/target-not-in-subject.json",
+      "a721744a269ccf0c53f134f0769ebde64fca71b9f89277645072f65b38563526"
+    ],
+    [
+      "examples/invalid/trust-level-extension.json",
+      "e8a7519f76aac7d67289da2191881bb54a2b6082d9223cc2411590aa90b921cd"
+    ],
+    [
+      "examples/invalid/unknown-form.json",
+      "ef76700528245a8f29290219054c12e774687b5f3a20d8c2725e52d439b4b946"
+    ],
+    [
+      "examples/invalid/unknown-without-reason.json",
+      "ca32249ebb9fd9ad3ac57551ae869b559c2a323490c6c2b6c1c3021bc627a58d"
+    ],
+    [
+      "examples/invalid/unread-reason-with-definitions.json",
+      "09164320187e318a86feeb22aab99d6eccf6c322e68dee048ec23f1a466f3e4b"
+    ],
+    [
+      "examples/invalid/valid-until-in-past.json",
+      "6d76eb4ec3b3fb2578a52a1204f2c4c8468d034252a98d75d1970464c7674509"
+    ],
+    [
+      "examples/invalid/version-guessed-empty.json",
+      "cba9c4d062ff5e60adb542dbfc02f412db2f49ae4af8126a0071a19cdd6b358c"
+    ],
+    [
+      "examples/valid/mcp-full.json",
+      "97b4896b668076860e92db0fd8d357ca8886cf90765128e338af88f5ff88cf68"
+    ],
+    [
+      "examples/valid/mcp-minimal.json",
+      "81d26af67072fffd54fd8949e0c673fd16dd1effa25eeef950380ec704cf169f"
+    ],
+    [
+      "examples/valid/mcp-unreachable.json",
+      "ad2e4d6099dd2c5ba65ddcdded6e0ec62de2cdfd90af7c8ebe12f8f60ff7d846"
+    ],
+    [
+      "examples/valid/mcp-withdrawn.json",
+      "56cae02d9997ad5aef11b20053c39e7254e02daf981229df9b0d7b6e529a2409"
+    ],
+    [
+      "examples/valid/skill.json",
+      "11accad9a955ef83f5f987439e3e889a3f9ee726f2db9541b59acd407f3facfe"
+    ],
+    [
+      "registries/forms.json",
+      "4f588b02358cb783e804d75c17ecee46709b3a5adf3db4578cee5d77b34b500a"
+    ],
+    [
+      "registries/vocabulary.json",
+      "64d604cac533b252fce529af526a8df469f25e402b258ea142da3448a311c354"
+    ],
+    [
+      "schemas/catalogue.schema.json",
+      "afe1e47aea3ffb6fffc37ba37c74c072204dcb107dcc0ee35c32b41e773b0802"
+    ],
+    [
+      "schemas/envelope.schema.json",
+      "da8e9d101ca1bead192ac7d4cdc87e9c973cfd82fd57bd0720effaad3c33c778"
+    ],
+    [
+      "schemas/evaluation.schema.json",
+      "c86f925689eed7375e105ca70ceec7a224bd99560661b8e161c2bd2f3a79c2b3"
+    ],
+    [
+      "schemas/evidence-record.schema.json",
+      "6a7fa69e9e921cd6f767a135cc56a7223f6071c24adc46587c158bbbfab55ad1"
+    ],
+    [
+      "schemas/index.schema.json",
+      "0f0728d5f04cc1d731791d27308fcfa196a787ec632131cf143db5a3a30ec15b"
+    ],
+    [
+      "schemas/key.schema.json",
+      "3ccb6ba0468861c694336ef6afec7c33f61cc144bda19069d5be1f83cc57c79c"
+    ],
+    [
+      "schemas/requirements.schema.json",
+      "df787a9310edee485e6a63d634bc7df657ce86c7374b77ac0fff60ba6520b2a5"
+    ],
+    [
+      "schemas/response.schema.json",
+      "a1f723a37f97f4b89aeb0ec75a88892e03b24cce8c3100052929ad65dfe73341"
+    ],
+    [
+      "schemas/statement.schema.json",
+      "c66722540e33bad799df938998da219dd441896ff0483ae3594420353bf10185"
+    ]
+  ],
+  "vectors": [
+    {
+      "group": "jcs",
+      "file": "conformance/jcs/vectors.json",
+      "expect": "see file"
+    },
+    {
+      "group": "record",
+      "file": "examples/invalid/score-field.json",
+      "expect": "invalid",
+      "rule": "schema",
+      "why": "A record must not carry a score"
+    },
+    {
+      "group": "record",
+      "file": "examples/invalid/trust-level-extension.json",
+      "expect": "invalid",
+      "rule": "schema",
+      "why": "A level smuggled in as an extension"
+    },
+    {
+      "group": "record",
+      "file": "examples/invalid/no-definitions-no-reason.json",
+      "expect": "invalid",
+      "rule": "schema",
+      "why": "An empty definitions list must say why nothing was read"
+    },
+    {
+      "group": "record",
+      "file": "examples/invalid/unread-reason-with-definitions.json",
+      "expect": "invalid",
+      "rule": "schema",
+      "why": "definitionsUnreadReason only goes with an empty list"
+    },
+    {
+      "group": "record",
+      "file": "examples/invalid/requirement-as-grade.json",
+      "expect": "invalid",
+      "rule": "schema",
+      "why": "requirement describes the cited text; it is not a severity"
+    },
+    {
+      "group": "record",
+      "file": "examples/invalid/relationship-as-praise.json",
+      "expect": "invalid",
+      "rule": "schema",
+      "why": "relationship states a fact from a fixed list"
+    },
+    {
+      "group": "record",
+      "file": "examples/invalid/model-fail.json",
+      "expect": "invalid",
+      "rule": "schema",
+      "why": "A language model flags candidates; it never yields fail"
+    },
+    {
+      "group": "record",
+      "file": "examples/invalid/disclosure-without-reason.json",
+      "expect": "invalid",
+      "rule": "schema",
+      "why": "Withholding details must say why"
+    },
+    {
+      "group": "record",
+      "file": "examples/invalid/attestation-with-rating.json",
+      "expect": "invalid",
+      "rule": "schema",
+      "why": "A certificate of someone else is referred to, never rated"
+    },
+    {
+      "group": "record",
+      "file": "examples/invalid/language-not-a-tag.json",
+      "expect": "invalid",
+      "rule": "schema",
+      "why": "language is a BCP 47 tag"
+    },
+    {
+      "group": "record",
+      "file": "examples/invalid/same-reviewer-twice.json",
+      "expect": "invalid",
+      "rule": "S5",
+      "why": "One reviewer gives one result per check"
+    },
+    {
+      "group": "record",
+      "file": "examples/invalid/heuristic-fail.json",
+      "expect": "invalid",
+      "rule": "schema",
+      "why": "A heuristic screen never yields fail"
+    },
+    {
+      "group": "record",
+      "file": "examples/invalid/unknown-without-reason.json",
+      "expect": "invalid",
+      "rule": "schema",
+      "why": "unknown must say why"
+    },
+    {
+      "group": "record",
+      "file": "examples/invalid/fail-without-evidence.json",
+      "expect": "invalid",
+      "rule": "schema",
+      "why": "fail must carry evidence"
+    },
+    {
+      "group": "record",
+      "file": "examples/invalid/met-without-basis.json",
+      "expect": "invalid",
+      "rule": "schema",
+      "why": "met must point at findings"
+    },
+    {
+      "group": "record",
+      "file": "examples/invalid/not-covered-empty.json",
+      "expect": "invalid",
+      "rule": "schema",
+      "why": "notCovered is never empty"
+    },
+    {
+      "group": "record",
+      "file": "examples/invalid/self-declared-finding.json",
+      "expect": "invalid",
+      "rule": "schema",
+      "why": "A finding cannot be self-declared"
+    },
+    {
+      "group": "record",
+      "file": "examples/invalid/declaration-as-observation.json",
+      "expect": "invalid",
+      "rule": "schema",
+      "why": "A declaration is always self-declared"
+    },
+    {
+      "group": "record",
+      "file": "examples/invalid/bad-digest.json",
+      "expect": "invalid",
+      "rule": "schema",
+      "why": "A digest is 64 lowercase hex characters"
+    },
+    {
+      "group": "record",
+      "file": "examples/invalid/unknown-form.json",
+      "expect": "invalid",
+      "rule": "schema",
+      "why": "The form must be a registered code"
+    },
+    {
+      "group": "record",
+      "file": "examples/invalid/version-guessed-empty.json",
+      "expect": "invalid",
+      "rule": "schema",
+      "why": "A missing version is stated, not left empty"
+    },
+    {
+      "group": "record",
+      "file": "examples/invalid/human-verified-anonymous.json",
+      "expect": "invalid",
+      "rule": "schema",
+      "why": "A human-verified finding names who verified it"
+    },
+    {
+      "group": "record",
+      "file": "examples/invalid/finished-before-started.json",
+      "expect": "invalid",
+      "rule": "S1",
+      "why": "The check cannot end before it starts"
+    },
+    {
+      "group": "record",
+      "file": "examples/invalid/basis-points-nowhere.json",
+      "expect": "invalid",
+      "rule": "S2",
+      "why": "basis must name findings of this record"
+    },
+    {
+      "group": "record",
+      "file": "examples/invalid/target-not-in-subject.json",
+      "expect": "invalid",
+      "rule": "S3",
+      "why": "target must name a definition of the subject"
+    },
+    {
+      "group": "record",
+      "file": "examples/invalid/supersedes-itself.json",
+      "expect": "invalid",
+      "rule": "S4",
+      "why": "A record cannot supersede itself"
+    },
+    {
+      "group": "record",
+      "file": "examples/invalid/duplicate-finding.json",
+      "expect": "invalid",
+      "rule": "S5",
+      "why": "One result per check and target"
+    },
+    {
+      "group": "record",
+      "file": "examples/invalid/met-on-unknown.json",
+      "expect": "invalid",
+      "rule": "S6",
+      "why": "met cannot rest on a finding that is not pass"
+    },
+    {
+      "group": "record",
+      "file": "examples/invalid/declaration-about-nothing.json",
+      "expect": "invalid",
+      "rule": "S7",
+      "why": "A declaration is about a definition of the subject or \"*\""
+    },
+    {
+      "group": "record",
+      "file": "examples/invalid/valid-until-in-past.json",
+      "expect": "invalid",
+      "rule": "S8",
+      "why": "validUntil lies after finishedAt"
+    },
+    {
+      "group": "record",
+      "file": "examples/invalid/duplicate-definition-name.json",
+      "expect": "invalid",
+      "rule": "S9",
+      "why": "Definition names are unique within a record"
+    },
+    {
+      "group": "record",
+      "file": "examples/valid/mcp-full.json",
+      "expect": "valid"
+    },
+    {
+      "group": "record",
+      "file": "examples/valid/mcp-minimal.json",
+      "expect": "valid"
+    },
+    {
+      "group": "record",
+      "file": "examples/valid/mcp-unreachable.json",
+      "expect": "valid"
+    },
+    {
+      "group": "record",
+      "file": "examples/valid/mcp-withdrawn.json",
+      "expect": "valid"
+    },
+    {
+      "group": "record",
+      "file": "examples/valid/skill.json",
+      "expect": "valid"
+    },
+    {
+      "group": "dsse",
+      "file": "conformance/dsse/valid-single.iap.dsse.json",
+      "expect": "valid",
+      "why": "One signature by an accepted key"
+    },
+    {
+      "group": "dsse",
+      "file": "conformance/dsse/valid-two-signatures.iap.dsse.json",
+      "expect": "valid",
+      "why": "Two accepted keys sign the same statement"
+    },
+    {
+      "group": "dsse",
+      "file": "conformance/dsse/valid-one-unknown-signer.iap.dsse.json",
+      "expect": "valid",
+      "why": "One accepted key and one the verifier does not know: the unknown one does not spoil the other"
+    },
+    {
+      "group": "dsse",
+      "file": "conformance/dsse/valid-no-definitions.iap.dsse.json",
+      "expect": "valid",
+      "why": "A record that read no definition; the statement names the reference instead"
+    },
+    {
+      "group": "dsse",
+      "file": "conformance/dsse/valid-one-revoked-signer.iap.dsse.json",
+      "expect": "valid",
+      "why": "A revoked key and a key in use both sign: the key in use is enough"
+    },
+    {
+      "group": "dsse",
+      "file": "conformance/dsse/invalid-payload-type.json",
+      "expect": "invalid",
+      "rule": "V1",
+      "why": "payloadType is not the in-toto type"
+    },
+    {
+      "group": "dsse",
+      "file": "conformance/dsse/invalid-payload-not-base64.json",
+      "expect": "invalid",
+      "rule": "V1",
+      "why": "payload is not Base64"
+    },
+    {
+      "group": "dsse",
+      "file": "conformance/dsse/invalid-no-signature.json",
+      "expect": "invalid",
+      "rule": "V1",
+      "why": "signatures is empty"
+    },
+    {
+      "group": "dsse",
+      "file": "conformance/dsse/invalid-payload-changed.json",
+      "expect": "invalid",
+      "rule": "V2",
+      "why": "A fail was turned into a pass after signing"
+    },
+    {
+      "group": "dsse",
+      "file": "conformance/dsse/invalid-unknown-signer.json",
+      "expect": "invalid",
+      "rule": "V2",
+      "why": "The only signature is by a key the verifier does not accept"
+    },
+    {
+      "group": "dsse",
+      "file": "conformance/dsse/invalid-keyid-of-another-key.json",
+      "expect": "invalid",
+      "rule": "V2",
+      "why": "The signature is by an unknown key but carries the keyid of an accepted one"
+    },
+    {
+      "group": "dsse",
+      "file": "conformance/dsse/invalid-predicate-type.json",
+      "expect": "invalid",
+      "rule": "V3",
+      "why": "A validly signed statement of another predicate type"
+    },
+    {
+      "group": "dsse",
+      "file": "conformance/dsse/invalid-payload-not-json.json",
+      "expect": "invalid",
+      "rule": "V3",
+      "why": "A validly signed payload that is not JSON"
+    },
+    {
+      "group": "dsse",
+      "file": "conformance/dsse/invalid-record-with-score.json",
+      "expect": "invalid",
+      "rule": "V4",
+      "why": "A validly signed statement whose record breaks IAP-1: a signature does not make a record valid"
+    },
+    {
+      "group": "dsse",
+      "file": "conformance/dsse/invalid-subject-digest.json",
+      "expect": "invalid",
+      "rule": "V5",
+      "why": "The statement names a digest the record does not have"
+    },
+    {
+      "group": "dsse",
+      "file": "conformance/dsse/invalid-subject-extra.json",
+      "expect": "invalid",
+      "rule": "V5",
+      "why": "The statement names a definition the record does not have"
+    },
+    {
+      "group": "dsse",
+      "file": "conformance/dsse/invalid-key-not-yet-in-use.json",
+      "expect": "invalid",
+      "rule": "V6",
+      "why": "The key's notBefore lies after the record's finishedAt"
+    },
+    {
+      "group": "dsse",
+      "file": "conformance/dsse/invalid-key-revoked.json",
+      "expect": "invalid",
+      "rule": "V6",
+      "why": "The only signature is by a revoked key"
+    },
+    {
+      "group": "dsse",
+      "file": "conformance/dsse/invalid-key-expired.json",
+      "expect": "invalid",
+      "rule": "V6",
+      "why": "The record was finished after the key's notAfter"
+    },
+    {
+      "group": "catalogue",
+      "file": "examples/catalogue/example-rules-2026.11.json",
+      "expect": "valid",
+      "why": "The catalogue of the rule set the example records use"
+    },
+    {
+      "group": "catalogue",
+      "file": "conformance/catalogue/invalid-duplicate-id.json",
+      "expect": "invalid",
+      "rule": "C1",
+      "why": "Two checks share one id"
+    },
+    {
+      "group": "catalogue",
+      "file": "conformance/catalogue/invalid-replaced-by-nothing.json",
+      "expect": "invalid",
+      "rule": "C2",
+      "why": "A deprecated check names a replacement that is not in the catalogue"
+    },
+    {
+      "group": "catalogue",
+      "file": "conformance/catalogue/invalid-same-as-itself.json",
+      "expect": "invalid",
+      "rule": "C3",
+      "why": "A check is declared the same as itself"
+    },
+    {
+      "group": "catalogue",
+      "file": "conformance/catalogue/invalid-heuristic-may-fail.json",
+      "expect": "invalid",
+      "rule": "schema",
+      "why": "A heuristic check lists fail among its outcomes"
+    },
+    {
+      "group": "catalogue",
+      "file": "conformance/catalogue/invalid-model-may-fail.json",
+      "expect": "invalid",
+      "rule": "schema",
+      "why": "A language-model check lists fail among its outcomes"
+    },
+    {
+      "group": "catalogue",
+      "file": "conformance/catalogue/invalid-severity.json",
+      "expect": "invalid",
+      "rule": "schema",
+      "why": "A catalogue describes checks; it does not grade them"
+    },
+    {
+      "group": "catalogue",
+      "file": "conformance/catalogue/invalid-unknown-form.json",
+      "expect": "invalid",
+      "rule": "schema",
+      "why": "appliesTo uses registered form codes"
+    },
+    {
+      "group": "catalogue",
+      "file": "conformance/catalogue/use-other-version.json",
+      "expect": "invalid",
+      "rule": "K1",
+      "record": "examples/valid/mcp-full.json",
+      "why": "The record names another version of the rule set"
+    },
+    {
+      "group": "catalogue",
+      "file": "conformance/catalogue/use-unknown-check.json",
+      "expect": "invalid",
+      "rule": "K2",
+      "record": "examples/valid/mcp-full.json",
+      "why": "The record has a finding for a check the catalogue does not contain"
+    },
+    {
+      "group": "catalogue",
+      "file": "conformance/catalogue/use-other-method.json",
+      "expect": "invalid",
+      "rule": "K3",
+      "record": "examples/valid/mcp-full.json",
+      "why": "The record calls a check deterministic that the catalogue calls heuristic"
+    },
+    {
+      "group": "catalogue",
+      "file": "conformance/catalogue/use-impossible-outcome.json",
+      "expect": "invalid",
+      "rule": "K4",
+      "record": "examples/valid/mcp-full.json",
+      "why": "The record gives an outcome the catalogue says the check cannot give"
+    },
+    {
+      "group": "catalogue",
+      "file": "conformance/catalogue/use-wrong-form.json",
+      "expect": "invalid",
+      "rule": "K5",
+      "record": "examples/valid/mcp-full.json",
+      "why": "The record applies a check to a form the catalogue does not list for it"
+    },
+    {
+      "group": "response",
+      "file": "conformance/response/valid-dispute.json",
+      "expect": "valid",
+      "why": "The publisher disputes one finding and asks for a re-check"
+    },
+    {
+      "group": "response",
+      "file": "conformance/response/valid-fixed.json",
+      "expect": "valid",
+      "why": "The publisher states which version fixes a finding"
+    },
+    {
+      "group": "response",
+      "file": "conformance/response/invalid-fixed-without-version.json",
+      "expect": "invalid",
+      "rule": "schema",
+      "why": "fixed names the version that carries the fix"
+    },
+    {
+      "group": "response",
+      "file": "conformance/response/invalid-dispute-of-nothing.json",
+      "expect": "invalid",
+      "rule": "schema",
+      "why": "A dispute says which findings it disputes"
+    },
+    {
+      "group": "response",
+      "file": "conformance/response/invalid-fixed-in-on-context.json",
+      "expect": "invalid",
+      "rule": "schema",
+      "why": "Only a fixed response carries fixedIn"
+    },
+    {
+      "group": "response",
+      "file": "conformance/response/invalid-verdict.json",
+      "expect": "invalid",
+      "rule": "schema",
+      "why": "A response is a statement; it carries no verdict about anyone"
+    },
+    {
+      "group": "response",
+      "file": "conformance/response/invalid-anonymous.json",
+      "expect": "invalid",
+      "rule": "schema",
+      "why": "A response says who it is from"
+    },
+    {
+      "group": "evaluate",
+      "file": "conformance/evaluate/current.json",
+      "expect": "current",
+      "why": "Nothing changed: each requirement is answered by its findings"
+    },
+    {
+      "group": "evaluate",
+      "file": "conformance/evaluate/stale-definition-changed.json",
+      "expect": "stale",
+      "why": "One definition changed: every requirement is unknown, none is unsatisfied"
+    },
+    {
+      "group": "evaluate",
+      "file": "conformance/evaluate/stale-definition-added.json",
+      "expect": "stale",
+      "why": "The server offers a tool the record never read"
+    },
+    {
+      "group": "evaluate",
+      "file": "conformance/evaluate/stale-definition-removed.json",
+      "expect": "stale",
+      "why": "A tool the record read is no longer offered"
+    },
+    {
+      "group": "evaluate",
+      "file": "conformance/evaluate/expired-by-checker.json",
+      "expect": "expired",
+      "why": "The re-check date the checker gave has passed"
+    },
+    {
+      "group": "evaluate",
+      "file": "conformance/evaluate/expired-by-consumer.json",
+      "expect": "expired",
+      "why": "The consumer allows 30 days; the check is older"
+    },
+    {
+      "group": "evaluate",
+      "file": "conformance/evaluate/unverified.json",
+      "expect": "unverified",
+      "why": "The consumer requires a signature and has none it accepts"
+    },
+    {
+      "group": "evaluate",
+      "file": "conformance/evaluate/verified.json",
+      "expect": "current",
+      "why": "The consumer requires a signature and an accepted key signed the record"
+    },
+    {
+      "group": "evaluate",
+      "file": "conformance/evaluate/withdrawn.json",
+      "expect": "withdrawn",
+      "why": "The checker withdrew the record"
+    },
+    {
+      "group": "evaluate",
+      "file": "conformance/evaluate/superseded.json",
+      "expect": "superseded",
+      "why": "The consumer knows a newer record that replaces this one"
+    },
+    {
+      "group": "evaluate",
+      "file": "conformance/evaluate/unbound.json",
+      "expect": "unbound",
+      "why": "The record read no definition, so it is about no definition"
+    },
+    {
+      "group": "evaluate",
+      "file": "conformance/evaluate/other-rule-set.json",
+      "expect": "current",
+      "why": "The requirements name another rule set than the record uses"
+    },
+    {
+      "group": "evaluate",
+      "file": "conformance/evaluate/invalid-record.json",
+      "expect": "invalid",
+      "why": "The record is not valid: nothing in it is used"
+    },
+    {
+      "group": "index",
+      "file": "conformance/index/valid-checker.json",
+      "expect": "valid",
+      "why": "A checker's index: keys, one current and one superseded record"
+    },
+    {
+      "group": "index",
+      "file": "conformance/index/valid-pointer.json",
+      "expect": "valid",
+      "why": "A publisher's pointer to a checker's index"
+    },
+    {
+      "group": "index",
+      "file": "conformance/index/invalid-empty.json",
+      "expect": "invalid",
+      "rule": "schema",
+      "why": "Neither records nor pointers"
+    },
+    {
+      "group": "index",
+      "file": "conformance/index/invalid-summary.json",
+      "expect": "invalid",
+      "rule": "schema",
+      "why": "An index carries no summary of any subject"
+    },
+    {
+      "group": "index",
+      "file": "conformance/index/invalid-ranked-entry.json",
+      "expect": "invalid",
+      "rule": "schema",
+      "why": "An entry carries no evaluation"
+    },
+    {
+      "group": "index",
+      "file": "conformance/index/invalid-no-file.json",
+      "expect": "invalid",
+      "rule": "schema",
+      "why": "An entry must say where the record or envelope is"
+    },
+    {
+      "group": "index",
+      "file": "conformance/index/invalid-superseded-by-nothing.json",
+      "expect": "invalid",
+      "rule": "schema",
+      "why": "superseded must name the record that replaces it"
+    },
+    {
+      "group": "index",
+      "file": "conformance/index/invalid-status.json",
+      "expect": "invalid",
+      "rule": "schema",
+      "why": "status is current, superseded or withdrawn"
+    },
+    {
+      "group": "index",
+      "file": "conformance/index/invalid-pointer-http.json",
+      "expect": "invalid",
+      "rule": "schema",
+      "why": "A pointer must be an https URL"
+    },
+    {
+      "group": "index",
+      "file": "conformance/index/invalid-file-scheme.json",
+      "expect": "invalid",
+      "rule": "schema",
+      "why": "A file location is https or relative, never another scheme"
+    },
+    {
+      "group": "index",
+      "file": "conformance/index/invalid-sha256-mismatch.json",
+      "expect": "invalid",
+      "rule": "X1",
+      "why": "The file does not have the digest the entry states"
+    },
+    {
+      "group": "index",
+      "file": "conformance/index/invalid-copied-time.json",
+      "expect": "invalid",
+      "rule": "X2",
+      "why": "finishedAt in the entry differs from the record"
+    },
+    {
+      "group": "index",
+      "file": "conformance/index/invalid-copied-subject.json",
+      "expect": "invalid",
+      "rule": "X2",
+      "why": "The entry names another subject than the record"
+    },
+    {
+      "group": "index",
+      "file": "conformance/index/invalid-response-digest.json",
+      "expect": "invalid",
+      "rule": "X1",
+      "why": "A listed response does not have the digest the entry states"
+    },
+    {
+      "group": "index",
+      "file": "conformance/index/invalid-response-edited.json",
+      "expect": "invalid",
+      "rule": "X3",
+      "why": "The entry says the response is an acknowledgement; the response is a dispute"
+    },
+    {
+      "group": "index",
+      "file": "conformance/index/invalid-catalogue-digest.json",
+      "expect": "invalid",
+      "rule": "X1",
+      "why": "The catalogue does not have the digest the index states"
+    }
+  ]
+}

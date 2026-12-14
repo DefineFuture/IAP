@@ -1,0 +1,85 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "iap-protocol"
+version = "0.1.0a1"
+description = "Reference implementation of the Intelligent Access Protocol (IAP) draft: evidence records about MCP servers, APIs, agents and skills. A Draft, not a standard."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+authors = [{ name = "Nanjing Define Future Technology Co., Ltd." }]
+keywords = ["iap", "intelligent-access", "mcp", "evidence", "dsse", "in-toto", "agents"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Topic :: Security",
+  "Topic :: Software Development :: Quality Assurance",
+  "Typing :: Typed",
+]
+dependencies = ["jsonschema>=4.18"]
+
+[project.optional-dependencies]
+sign = ["cryptography>=42"]
+dev = ["pytest>=8", "ruff>=0.6", "mypy>=1.10", "cryptography>=42", "build>=1.2"]
+
+[project.scripts]
+iap = "iap.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/DefineFuture/iap"
+Specification = "https://github.com/DefineFuture/iap/tree/main/specs"
+Issues = "https://github.com/DefineFuture/iap/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/iap"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"schemas" = "iap/data/schemas"
+"registries" = "iap/data/registries"
+
+[tool.hatch.build.targets.sdist]
+include = [
+  "src", "tests", "schemas", "registries", "conformance", "examples", "specs", "tools",
+  "README.md", "README.zh-CN.md", "CHANGELOG.md", "LICENSE", "LICENSE-docs.md", "NOTICE",
+  "CONTRIBUTING.md", "SECURITY.md", "CODE_OF_CONDUCT.md",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+src = ["src", "tests"]
+extend-exclude = ["tools"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "S", "C4", "SIM", "RUF"]
+ignore = [
+  "S101",   # assert is how pytest works, and documents invariants in the library
+  "S310",   # urls are checked by iap.index.check_url before any request
+  "RUF001", "RUF002", "RUF003",  # the documentation quotes typographic characters on purpose
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S", "B011"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+files = ["src/iap"]
+
+[[tool.mypy.overrides]]
+module = ["jsonschema", "jsonschema.*"]
+ignore_missing_imports = true
+follow_imports = "skip"

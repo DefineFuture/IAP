@@ -1,0 +1,14 @@
+IAP - Intelligent Access Protocol (Draft) and its reference implementation
+Copyright 2026 Nanjing Define Future Technology Co., Ltd. (南京定义未来科技有限公司)
+
+This product is developed by the CapaLens project.
+
+The code, schemas, registries, examples, test vectors and tools are licensed under the Apache License,
+Version 2.0 (see LICENSE). The specification text and figures under specs/ are licensed under Creative
+Commons Attribution 4.0 International (see LICENSE-docs.md).
+
+IAP is a Draft. It is not a standard adopted by any standards body and it is not part of MCP.
+
+The Ed25519 code in src/iap/ed25519.py follows the reference implementation published in RFC 8032,
+section 6. The key pairs in conformance/dsse/keys.json are test keys whose seeds are public; they must
+never be used for a real signature.

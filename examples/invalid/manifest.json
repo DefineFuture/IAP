@@ -1,0 +1,157 @@
+[
+  {
+    "file": "score-field.json",
+    "why": "A record must not carry a score",
+    "caughtBy": "schema"
+  },
+  {
+    "file": "trust-level-extension.json",
+    "why": "A level smuggled in as an extension",
+    "caughtBy": "schema"
+  },
+  {
+    "file": "no-definitions-no-reason.json",
+    "why": "An empty definitions list must say why nothing was read",
+    "caughtBy": "schema"
+  },
+  {
+    "file": "unread-reason-with-definitions.json",
+    "why": "definitionsUnreadReason only goes with an empty list",
+    "caughtBy": "schema"
+  },
+  {
+    "file": "requirement-as-grade.json",
+    "why": "requirement describes the cited text; it is not a severity",
+    "caughtBy": "schema"
+  },
+  {
+    "file": "relationship-as-praise.json",
+    "why": "relationship states a fact from a fixed list",
+    "caughtBy": "schema"
+  },
+  {
+    "file": "model-fail.json",
+    "why": "A language model flags candidates; it never yields fail",
+    "caughtBy": "schema"
+  },
+  {
+    "file": "disclosure-without-reason.json",
+    "why": "Withholding details must say why",
+    "caughtBy": "schema"
+  },
+  {
+    "file": "attestation-with-rating.json",
+    "why": "A certificate of someone else is referred to, never rated",
+    "caughtBy": "schema"
+  },
+  {
+    "file": "language-not-a-tag.json",
+    "why": "language is a BCP 47 tag",
+    "caughtBy": "schema"
+  },
+  {
+    "file": "same-reviewer-twice.json",
+    "why": "One reviewer gives one result per check",
+    "caughtBy": "S5"
+  },
+  {
+    "file": "heuristic-fail.json",
+    "why": "A heuristic screen never yields fail",
+    "caughtBy": "schema"
+  },
+  {
+    "file": "unknown-without-reason.json",
+    "why": "unknown must say why",
+    "caughtBy": "schema"
+  },
+  {
+    "file": "fail-without-evidence.json",
+    "why": "fail must carry evidence",
+    "caughtBy": "schema"
+  },
+  {
+    "file": "met-without-basis.json",
+    "why": "met must point at findings",
+    "caughtBy": "schema"
+  },
+  {
+    "file": "not-covered-empty.json",
+    "why": "notCovered is never empty",
+    "caughtBy": "schema"
+  },
+  {
+    "file": "self-declared-finding.json",
+    "why": "A finding cannot be self-declared",
+    "caughtBy": "schema"
+  },
+  {
+    "file": "declaration-as-observation.json",
+    "why": "A declaration is always self-declared",
+    "caughtBy": "schema"
+  },
+  {
+    "file": "bad-digest.json",
+    "why": "A digest is 64 lowercase hex characters",
+    "caughtBy": "schema"
+  },
+  {
+    "file": "unknown-form.json",
+    "why": "The form must be a registered code",
+    "caughtBy": "schema"
+  },
+  {
+    "file": "version-guessed-empty.json",
+    "why": "A missing version is stated, not left empty",
+    "caughtBy": "schema"
+  },
+  {
+    "file": "human-verified-anonymous.json",
+    "why": "A human-verified finding names who verified it",
+    "caughtBy": "schema"
+  },
+  {
+    "file": "finished-before-started.json",
+    "why": "The check cannot end before it starts",
+    "caughtBy": "S1"
+  },
+  {
+    "file": "basis-points-nowhere.json",
+    "why": "basis must name findings of this record",
+    "caughtBy": "S2"
+  },
+  {
+    "file": "target-not-in-subject.json",
+    "why": "target must name a definition of the subject",
+    "caughtBy": "S3"
+  },
+  {
+    "file": "supersedes-itself.json",
+    "why": "A record cannot supersede itself",
+    "caughtBy": "S4"
+  },
+  {
+    "file": "duplicate-finding.json",
+    "why": "One result per check and target",
+    "caughtBy": "S5"
+  },
+  {
+    "file": "met-on-unknown.json",
+    "why": "met cannot rest on a finding that is not pass",
+    "caughtBy": "S6"
+  },
+  {
+    "file": "declaration-about-nothing.json",
+    "why": "A declaration is about a definition of the subject or \"*\"",
+    "caughtBy": "S7"
+  },
+  {
+    "file": "valid-until-in-past.json",
+    "why": "validUntil lies after finishedAt",
+    "caughtBy": "S8"
+  },
+  {
+    "file": "duplicate-definition-name.json",
+    "why": "Definition names are unique within a record",
+    "caughtBy": "S9"
+  }
+]

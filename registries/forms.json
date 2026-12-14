@@ -1,0 +1,30 @@
+{
+  "registry": "ia-forms",
+  "version": "0.1-draft",
+  "note": "Form codes for Intelligent Access (IA-1 section 5). New codes are added by an enhancement proposal (IAP-0). Classes E and F are edge classes: recorded, but marked separately.",
+  "classes": [
+    {"id": "A", "title": {"zh": "AI 原生", "en": "AI-native"}, "edge": false},
+    {"id": "B", "title": {"zh": "通用程序接口", "en": "General program interfaces"}, "edge": false},
+    {"id": "C", "title": {"zh": "事件与消息", "en": "Events and messaging"}, "edge": false},
+    {"id": "D", "title": {"zh": "数据直连", "en": "Direct data access"}, "edge": false},
+    {"id": "E", "title": {"zh": "界面自动化", "en": "Interface automation"}, "edge": true},
+    {"id": "F", "title": {"zh": "编排与物理世界", "en": "Orchestration and the physical world"}, "edge": true}
+  ],
+  "forms": [
+    {"code": "mcp", "class": "A", "title": {"zh": "MCP 服务器（远程或本地）", "en": "MCP server (remote or local)"}},
+    {"code": "a2a", "class": "A", "title": {"zh": "智能体之间的协议", "en": "Agent-to-agent protocol"}},
+    {"code": "skill", "class": "A", "title": {"zh": "Skills 技能包", "en": "Agent skill"}},
+    {"code": "ai_plugin", "class": "A", "title": {"zh": "AI 平台的插件和应用", "en": "AI platform plugin or app"}},
+    {"code": "web_api", "class": "B", "title": {"zh": "Web API（REST、GraphQL、gRPC、WebSocket）", "en": "Web API (REST, GraphQL, gRPC, WebSocket)"}},
+    {"code": "sdk", "class": "B", "title": {"zh": "SDK 和程序库", "en": "SDK or library"}},
+    {"code": "cli", "class": "B", "title": {"zh": "命令行工具", "en": "Command-line tool"}},
+    {"code": "event_webhook", "class": "C", "title": {"zh": "Webhook、事件订阅、长连接推送", "en": "Webhook, event subscription, push stream"}},
+    {"code": "message_protocol", "class": "C", "title": {"zh": "消息中间件协议", "en": "Message broker protocol"}},
+    {"code": "database", "class": "D", "title": {"zh": "数据库协议和查询接口", "en": "Database protocol or query interface"}},
+    {"code": "file_storage", "class": "D", "title": {"zh": "文件与对象存储", "en": "File or object storage"}},
+    {"code": "browser_automation", "class": "E", "title": {"zh": "浏览器自动化", "en": "Browser automation"}},
+    {"code": "desktop_rpa", "class": "E", "title": {"zh": "桌面自动化和 RPA", "en": "Desktop automation and RPA"}},
+    {"code": "gateway", "class": "F", "title": {"zh": "聚合网关", "en": "Aggregating gateway"}},
+    {"code": "device_control", "class": "F", "title": {"zh": "设备与机器人控制", "en": "Device and robot control"}}
+  ]
+}

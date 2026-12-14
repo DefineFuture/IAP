@@ -1,0 +1,368 @@
+{
+  "registry": "iap-vocabulary",
+  "version": "0.1-draft",
+  "note": "Closed vocabularies used by IA-1 and IAP-1. None of them is a grade: they describe what was done or seen, never how good a subject is.",
+  "actions": [
+    {
+      "code": "read",
+      "title": {
+        "zh": "读取",
+        "en": "read"
+      },
+      "note": {
+        "zh": "查记录、搜文档",
+        "en": "look up records, search documents"
+      }
+    },
+    {
+      "code": "write",
+      "title": {
+        "zh": "写入",
+        "en": "write"
+      },
+      "note": {
+        "zh": "建工单、改数据",
+        "en": "create tickets, change data"
+      }
+    },
+    {
+      "code": "execute",
+      "title": {
+        "zh": "执行",
+        "en": "execute"
+      },
+      "note": {
+        "zh": "付款、部署、删除、发消息",
+        "en": "pay, deploy, delete, send messages"
+      }
+    },
+    {
+      "code": "orchestrate",
+      "title": {
+        "zh": "调度",
+        "en": "orchestrate"
+      },
+      "note": {
+        "zh": "指挥其他智能体、设备或工作流",
+        "en": "direct other agents, devices or workflows"
+      }
+    }
+  ],
+  "outcomes": [
+    {
+      "code": "pass",
+      "meaning": {
+        "zh": "这次观察到了这项性质",
+        "en": "the property was observed this time"
+      }
+    },
+    {
+      "code": "fail",
+      "meaning": {
+        "zh": "这次观察到了相反的情况",
+        "en": "the opposite was observed this time"
+      }
+    },
+    {
+      "code": "review",
+      "meaning": {
+        "zh": "启发式筛出的候选，需要人看",
+        "en": "a heuristic candidate that needs a human"
+      }
+    },
+    {
+      "code": "unknown",
+      "meaning": {
+        "zh": "无法判定，并写明原因",
+        "en": "could not be determined; the reason is given"
+      }
+    },
+    {
+      "code": "skip",
+      "meaning": {
+        "zh": "这项检查不适用于这个对象",
+        "en": "the check does not apply to this subject"
+      }
+    }
+  ],
+  "conditionStates": [
+    {
+      "code": "met",
+      "title": {
+        "zh": "已满足",
+        "en": "met"
+      }
+    },
+    {
+      "code": "unmet",
+      "title": {
+        "zh": "未满足",
+        "en": "unmet"
+      }
+    },
+    {
+      "code": "unknown",
+      "title": {
+        "zh": "未知",
+        "en": "unknown"
+      }
+    }
+  ],
+  "evidenceSources": [
+    {
+      "code": "self-declared",
+      "title": {
+        "zh": "自我声明",
+        "en": "self-declared"
+      }
+    },
+    {
+      "code": "documentation-reviewed",
+      "title": {
+        "zh": "文档核查",
+        "en": "documentation reviewed"
+      }
+    },
+    {
+      "code": "machine-checked",
+      "title": {
+        "zh": "机器检测",
+        "en": "machine checked"
+      }
+    },
+    {
+      "code": "human-verified",
+      "title": {
+        "zh": "人工校验",
+        "en": "human verified"
+      }
+    }
+  ],
+  "methods": [
+    {
+      "code": "deterministic",
+      "meaning": {
+        "zh": "确定性检查，同样输入得到同样结果",
+        "en": "same input, same result"
+      }
+    },
+    {
+      "code": "heuristic",
+      "meaning": {
+        "zh": "启发式筛查，不得给出 fail",
+        "en": "screening; never yields fail"
+      }
+    },
+    {
+      "code": "model",
+      "meaning": {
+        "zh": "语言模型判断，只标疑点，不得给出 fail",
+        "en": "a language model's judgement; it flags candidates and never yields fail"
+      }
+    },
+    {
+      "code": "manual",
+      "meaning": {
+        "zh": "人工核对",
+        "en": "checked by a person"
+      }
+    }
+  ],
+  "requirements": [
+    {
+      "code": "must",
+      "meaning": {
+        "zh": "所引规范要求必须如此",
+        "en": "the cited text requires it"
+      }
+    },
+    {
+      "code": "should",
+      "meaning": {
+        "zh": "所引规范建议如此",
+        "en": "the cited text recommends it"
+      }
+    },
+    {
+      "code": "informative",
+      "meaning": {
+        "zh": "记录事实，所引规范没有要求",
+        "en": "a recorded fact; the cited text sets no requirement"
+      }
+    }
+  ],
+  "identifierSchemes": [
+    {
+      "code": "mcp-registry-name",
+      "meaning": {
+        "zh": "MCP 注册中心里的服务器名称",
+        "en": "server name in an MCP registry"
+      }
+    },
+    {
+      "code": "url",
+      "meaning": {
+        "zh": "端点、描述文件或 Agent Card 的地址",
+        "en": "URL of an endpoint, description document or Agent Card"
+      }
+    },
+    {
+      "code": "purl",
+      "meaning": {
+        "zh": "程序包地址（Package URL）",
+        "en": "Package URL"
+      }
+    },
+    {
+      "code": "repo-path",
+      "meaning": {
+        "zh": "仓库地址加路径",
+        "en": "repository URL plus path"
+      }
+    }
+  ],
+  "definitionKinds": [
+    "mcp-tool",
+    "mcp-resource",
+    "mcp-prompt",
+    "openapi-document",
+    "agent-card",
+    "skill-definition",
+    "cli-help",
+    "other"
+  ],
+  "evidenceStatuses": [
+    {
+      "code": "invalid",
+      "meaning": {
+        "zh": "记录不合规范",
+        "en": "the record is not valid"
+      }
+    },
+    {
+      "code": "unverified",
+      "meaning": {
+        "zh": "要求签名，但没有可接受的签名",
+        "en": "a signature is required and none is acceptable"
+      }
+    },
+    {
+      "code": "withdrawn",
+      "meaning": {
+        "zh": "检查方已撤回",
+        "en": "withdrawn by the checker"
+      }
+    },
+    {
+      "code": "superseded",
+      "meaning": {
+        "zh": "已被更新的记录替代",
+        "en": "replaced by a newer record"
+      }
+    },
+    {
+      "code": "unbound",
+      "meaning": {
+        "zh": "记录没有绑定任何定义",
+        "en": "the record binds to no definition"
+      }
+    },
+    {
+      "code": "stale",
+      "meaning": {
+        "zh": "定义已变化，待复查",
+        "en": "a definition changed; needs another look"
+      }
+    },
+    {
+      "code": "expired",
+      "meaning": {
+        "zh": "超过复查期限",
+        "en": "past its re-check date"
+      }
+    },
+    {
+      "code": "current",
+      "meaning": {
+        "zh": "针对眼前的定义，且在期限内",
+        "en": "about the definitions at hand and within its period"
+      }
+    }
+  ],
+  "requirementStates": [
+    {
+      "code": "satisfied",
+      "title": {
+        "zh": "已满足",
+        "en": "satisfied"
+      }
+    },
+    {
+      "code": "unsatisfied",
+      "title": {
+        "zh": "未满足",
+        "en": "unsatisfied"
+      }
+    },
+    {
+      "code": "unknown",
+      "title": {
+        "zh": "未知",
+        "en": "unknown"
+      }
+    }
+  ],
+  "responseKinds": [
+    {
+      "code": "acknowledge",
+      "meaning": {
+        "zh": "确认记录所述情况",
+        "en": "confirms what the record says"
+      }
+    },
+    {
+      "code": "dispute",
+      "meaning": {
+        "zh": "不同意某些检查结果，并说明理由",
+        "en": "disagrees with findings and says why"
+      }
+    },
+    {
+      "code": "fixed",
+      "meaning": {
+        "zh": "声明已在某个版本修正",
+        "en": "states that a version fixes it"
+      }
+    },
+    {
+      "code": "context",
+      "meaning": {
+        "zh": "补充背景，不表示同意或反对",
+        "en": "adds context without agreeing or disagreeing"
+      }
+    }
+  ],
+  "checkerRelationships": [
+    {
+      "code": "independent",
+      "meaning": {
+        "zh": "检查方与发布者没有委托或隶属关系",
+        "en": "no commission from, and no common ownership with, the publisher"
+      }
+    },
+    {
+      "code": "commissioned",
+      "meaning": {
+        "zh": "受发布者委托或由其付费",
+        "en": "asked or paid by the publisher"
+      }
+    },
+    {
+      "code": "self",
+      "meaning": {
+        "zh": "发布者检查自己的接入",
+        "en": "the publisher checking its own access"
+      }
+    }
+  ]
+}
